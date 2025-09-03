@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pingaleon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пингалеон"
+en_name = "Pingaleon"
+description = "Этот волшебный зверёк сочетает в себе острые зубы и крепкие лапы крокодила с гладким черно-белым оперением и плавниками пингвина. У него есть крокодилья пасть и смешная походка пингвина. Пингалеон обитает в холодных ледяных водах и на снежных берегах, где он плавает среди айсбергов и скользит по льду. Он любит нырять в ледяные воды"
+en_description = "This magical animal combines the sharp teeth and strong paws of a crocodile with the sleek black and white plumage and fins of a penguin.  It has a crocodile mouth and the funny gait of a penguin. The Pingaleon lives in cold icy waters and on snowy shores, where it swims among icebergs and glides on ice. He likes to dive into the icy waters"
+father = "Крокодил"
+mother = "Пингвин"
+enabled = false

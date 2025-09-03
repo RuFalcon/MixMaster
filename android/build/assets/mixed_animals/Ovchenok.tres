@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Ovchenok.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Овчёнок"
+en_name = "Ovchenok"
+description = "Овчёнок объединяет в себе нежность и милоту цыплёнка с пушистой шерстью и спокойствием овцы. У Овчёнка мягкая пушистая шерсть овцы и нежный клюв цыплёнка, а его маленькие ножки делают его похожим на маленькую овечку. Овчёнок обитает на зелёных лугах, где бегает вместе с овечками и исследует окружающий мир. Он обожает пастись на сочной травке и слушать пение птиц"
+en_description = "Ovchenok combines the tenderness and cuteness of a chicken with the fluffy fur and calmness of a sheep. Ovchenok has the soft fluffy fur of a sheep and the gentle beak of a chicken, and his little feet make him look like a little sheep. The Ovchenok lives in green meadows where it runs around with the sheep and explores the world around it. He loves to graze on the lush grass and listen to the birds singing"
+father = "Цыплёнок"
+mother = "Овца"
+enabled = false

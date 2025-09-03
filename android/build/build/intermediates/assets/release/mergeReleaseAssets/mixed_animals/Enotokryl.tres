@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Enotokryl.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Енотокрыл"
+en_name = "Enotokryl"
+description = "Енотокрыл сочетает в себе яркое оперение и лёгкость синицы с пушистой шерстью и полосатым хвостом енота. У Енотокрыла есть маленькие крылышки синицы и ловкие лапки енота. Енотокрыл обитает в волшебных лесах и на берегах ручьёв. Он любит летать среди деревьев, исследуя каждую ветку, и ловко лазать по стволам"
+en_description = "Enotokryl combines the bright plumage and lightness of a tit with the fluffy fur and striped tail of a raccoon. Enotokryl has the small wings of a tit and the nimble feet of a raccoon. Enotokryl lives in magical forests and on the banks of streams. He likes to fly among the trees, exploring every branch, and cleverly climbing trunks"
+father = "Синица"
+mother = "Енот"
+enabled = false

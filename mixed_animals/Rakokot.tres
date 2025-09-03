@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Rakokot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Ракокот"
+en_name = "Rakokot"
+description = "Ракокот обладает игривым нравом кролика и уютной независимостью кота. У Ракокота мягкая и пушистая шерсть кота, украшенная длинными ушками и милым пушистым хвостом кролика. Его острый носик и проницательный взгляд делают его настоящим милым и весёлым созданием. Ракокот обожает проводить время как на свежем воздухе, так и в уютном домашнем тепле"
+en_description = "Rakokot has the playful disposition of a rabbit and the cozy independence of a cat. Rakokot has soft and fluffy cat fur, adorned with long ears and a cute fluffy bunny tail. His pointy nose and penetrating gaze make him a real cute and fun creature. Rakocot loves to spend time both outdoors and in the cozy warmth of home"
+father = "Кот"
+mother = "Енот"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Svinocyp.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Свиноцып"
+en_name = "Svinocyp"
+description = "Свиноцып живёт в уютном свинарнике, где играет с маленькими поросятами и кушает сочные овощи. Он обожает купаться в грязи и проводить время на солнышке, а его весёлые звуки привносят радость и веселье в окружающий мир"
+en_description = "Svinocyp lives in a cozy pigsty where he plays with little piglets and eats juicy vegetables. He loves to swim in the mud and spend time in the sun, and his cheerful sounds bring joy and fun to the world around him"
+father = "Цыплёнок"
+mother = "Свинья"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Jabed.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Жабедь"
+en_name = "Gabed"
+description = "Этот волшебный зверёк сочетает в себе мощное тело медведя с мягкой, зелёной кожей лягушки. У него есть мощные лапы, как у медведя, и длинные, упругие ноги, как у лягушки, которые позволяют ему прыгать на огромные расстояния. Жабедь обожает проводить время на берегу озера, где он исследует водные глубины и ловит вкусных жуков"
+en_description = "This magical animal combines the powerful body of a bear with the soft, green skin of a frog. He has powerful paws like a bear and long, stubby legs like a frog that allow him to leap great distances. Gabed loves spending time on the shore of the lake, where he explores the watery depths and catches tasty bugs"
+father = "Медведь"
+mother = "Лягушка"
+enabled = false

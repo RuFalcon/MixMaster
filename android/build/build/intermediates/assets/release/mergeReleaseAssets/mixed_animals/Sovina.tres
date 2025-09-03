@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovina.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Совина"
+en_name = "Sovina"
+description = "Представьте себе Совину, сову в форме свиньи — удивительное существо с пушистым перьями телом, украшенным мудрыми глазами и носом, похожим на хрюканье. Ее крылья, хоть и маленькие, позволяют ей летать ночью, а мягкое белое перо образует своеобразный «хохолок» на ее голове. Совина обитает в темных лесах, где она проводит свои ночи"
+en_description = "Imagine Sovina, a pig-shaped owl, a marvelous creature with a fluffy feathery body adorned with wise eyes and a nose like a grunt. Its wings, though small, allow it to fly at night, and a soft white feather forms a kind of “crest” on its head. The Sovina lives in dark forests where it spends its nights"
+father = "Сова"
+mother = "Свинья"
+enabled = false

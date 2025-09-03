@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Ovcyshka.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Овцышка"
+en_name = "Ovcyshka"
+description = "Овцышка живет в уютной норке, спрятанной среди зеленых лугов. Ее любопытство исследует каждый кустик травы и каждый уголок своего маленького домика. Ее острые умные глазки всегда находят что-то интересное, и ее мягкое шерстистое тело всегда готово к дружелюбному объятию"
+en_description = "Ovcyshka lives in a cozy burrow hidden among green meadows. Her curiosity explores every clump of grass and every corner of her little house. Her sharp intelligent eyes always find something interesting and her soft woolly body is always ready for a friendly hug"
+father = "Мышь"
+mother = "Овца"
+enabled = false

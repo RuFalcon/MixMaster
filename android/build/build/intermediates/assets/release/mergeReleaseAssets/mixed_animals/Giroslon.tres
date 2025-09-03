@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Giroslon.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жирослон"
+en_name = "Giroslon"
+description = "Жирослон - величественный гибрид, сочетающий в себе красоту и грацию жирафа с мощью и силой слона. Его туловище величественно и массивно, как у слона, с могучими слоновьими ушами и массивным хоботом. Он обладает изящной походкой жирафа и мощным толчком слона, позволяя ему беспрепятственно передвигаться как по саваннам, так и по джунглям"
+en_description = "The Giroslon is a majestic hybrid that combines the beauty and grace of a giraffe with the power and strength of an elephant. His torso is as majestic and massive as an elephant's, with mighty elephant ears and a massive trunk. He has the graceful gait of a giraffe and the powerful kick of an elephant, allowing him to move unimpeded across both savannahs and jungles"
+father = "Слон"
+mother = "Жираф"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Slonorog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Слонорог"
+en_name = "Slonorog"
+description = "Слонорог — это величественное существо с могучим телом слона и волшебным рогом единорога. Его окрас блестит под солнцем, создавая впечатление звездного неба в середине дня. Он обладает необыкновенной силой слона и мудростью единорога, что делает его идеальным защитником и проводником в мире фантазий"
+en_description = "The Slonorog's horn is a majestic creature with the mighty body of an elephant and the magical horn of a unicorn. His coloring glistens under the sun, giving the impression of a starry sky in the middle of the day. He has the extraordinary strength of an elephant and the wisdom of a unicorn, making him the perfect protector and guide to the world of fantasy"
+father = "Слон"
+mother = "Единорог"
+enabled = false

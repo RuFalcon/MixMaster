@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Lilin.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Лилин"
+en_name = "Lilin"
+description = "Он обладает аристократичной грацией оленя и хитрой уловкой лисицы. Лилин — это зверь с красивыми рогами оленя и пушистым хвостом лисы. Его мех имеет пятнистый окрас, меняющийся в зависимости от времени года, идеально смешиваясь с окружающей средой. Его глаза, полные ума и хитрости, заставляют всех окружающих восхищаться"
+en_description = "He has the aristocratic grace of a stag and the cunning wiles of a fox. The Lilin is an animal with the beautiful antlers of a deer and the fluffy tail of a fox. His fur has a spotted color that changes with the seasons, blending in perfectly with his surroundings. His eyes, full of intelligence and cunning, make everyone around him admire him"
+father = "Олень"
+mother = "Лиса"
+enabled = false

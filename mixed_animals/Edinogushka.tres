@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Edinogushka.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Единогушка"
+en_name = "Edinogushka"
+description = "Единогушка — это волшебное существо, слияние изящной лягушки и магического единорога. Его покрытие напоминает изумрудный лес и усыпано яркими, переливающимися каплями росы. Его грациозные ноги, похожие на лягушачьи, позволяют ему прыгать на невообразимые расстояния, а на голове располагается мягкий рог, излучающий свет и магию"
+en_description = "The Edinogushka is a magical creature, a fusion of a graceful frog and a magical unicorn. His covering resembles an emerald forest and is studded with bright, shimmering dewdrops. His graceful frog-like legs allow him to leap unimaginable distances, and his head is covered with a soft horn that radiates light and magic"
+father = "Лягушка"
+mother = "Единорог"
+enabled = false

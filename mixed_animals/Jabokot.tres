@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Jabokot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жабокот"
+en_name = "Toadcat"
+description = "Этот уникальный и весёлый зверь сочетает в себе ловкость кота и весёлость лягушки. Жабокот — символ приключений и веселья, всегда готовая показать новые трюки и устроить весёлые игры. Жабокот обитает в таинственных болотах, где он плавает по воде и ловит насекомых своими ловкими лапками"
+en_description = "This unique and fun animal combines the agility of a cat with the cheerfulness of a frog. Toadcat is a symbol of adventure and fun, always ready to show off new tricks and have fun games. Toadcat lives in mysterious swamps where he swims through the water and catches insects with his nimble paws"
+father = "Кот"
+mother = "Лягушка"
+enabled = false

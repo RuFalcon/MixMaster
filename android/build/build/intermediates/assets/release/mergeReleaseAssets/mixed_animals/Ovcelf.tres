@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Ovcelf.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Овцельф"
+en_name = "Ovcelf"
+description = "Овцельф – это удивительное существо с пушистым телом овцы и грациозной спиной дельфина. Ее копыта превратились в изящные ласты, позволяющие ей проворно плавать в воде. Ее грациозные движения в воде напоминают танец дельфина, а ее способность усмиряться в окружении стада напоминает о ее овечьей природе"
+en_description = "Ovcelf is an amazing creature with the fluffy body of a sheep and the graceful back of a dolphin. Her hooves have been transformed into graceful flippers that allow her to swim nimbly in the water. Her graceful movements in the water are reminiscent of a dolphin's dance, and her ability to calm down when surrounded by a flock is reminiscent of her sheep nature"
+father = "Дельфин"
+mother = "Овца"
+enabled = false

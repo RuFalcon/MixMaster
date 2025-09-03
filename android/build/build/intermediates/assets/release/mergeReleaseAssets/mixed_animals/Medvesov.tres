@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Medvesov.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Медвесов"
+en_name = "Medvesov"
+description = "У медвесова есть острые когти и милые ушки, способные вращаться на 180 градусов, как у совы. Медвесов обожает проводить ночи в лесу, где он летает над вершинами деревьев и ищет вкусные ягоды и орехи. Благодаря своим крыльям, он может разглядывать каждый уголок и находить скрытые сокровища. Он любит разгадывать головоломки и решать загадки"
+en_description = "Medvesov has sharp claws and cute ears that can rotate 180 degrees like an owl. Medvesov loves to spend his nights in the forest, where he flies above the treetops and searches for tasty berries and nuts. Thanks to his wings, he can peer into every corner and find hidden treasures. He loves to solve puzzles and solve riddles"
+father = "Медведь"
+mother = "Сова"
+enabled = false

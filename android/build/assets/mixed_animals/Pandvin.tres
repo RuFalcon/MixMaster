@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pandvin.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пандвин"
+en_name = "Pandwin"
+description = "Представьте себе Пандвина — это милый и веселый персонаж, объединяющий в себе изысканную черно-белую окраску панды и изящество и крошечные лапки пингвина. Пандвин обожает прыгать и танцевать под музыку, используя свои крылья-лопатки, чтобы имитировать плавные движения пингвина на льду. Его яркие глаза сверкают от веселья и любопытства"
+en_description = "Imagine Pandwin is a cute and fun character that combines the exquisite black and white coloring of a panda with the grace and tiny feet of a penguin. Pandwin loves to jump and dance to music, using his paddle wings to mimic the smooth movements of a penguin on the ice. His bright eyes sparkle with fun and curiosity"
+father = "Панда"
+mother = "Пингвин"
+enabled = false

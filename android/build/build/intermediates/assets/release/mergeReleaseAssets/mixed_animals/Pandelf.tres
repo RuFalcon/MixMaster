@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pandelf.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пандельф"
+en_name = "Pandelf"
+description = "Познакомьтесь с Пандельфом — удивительным гибридом панды и дельфина! Пандельф любит плавать в водоёмах, устраивая акробатические трюки, и одновременно обожает лениво загорать на берегу, поедая бамбук. С ним всегда весело: он сочетает в себе дружелюбие дельфина и забавные повадки панды"
+en_description = "Meet Pandelf, an amazing panda-dolphin hybrid! Pandelf loves to swim in water bodies, performing acrobatic tricks, and at the same time loves to sunbathe lazily on the shore, eating bamboo. He's always fun to play with, combining the friendliness of a dolphin with the funny behavior of a panda"
+father = "Дельфин"
+mother = "Панда"
+enabled = false

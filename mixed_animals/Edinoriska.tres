@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Edinoriska.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Единориска"
+en_name = "Edinoriska"
+description = "Волшебное создание, известное как Единориска, объединяет в себе грацию и загадочность единорога с хитростью и проницательностью лисы. На его переднем лбу расположен массивный рог единорога, окруженный пушистыми ушами лисы. Единориска обладает удивительной мудростью и интуицией, способной разгадывать самые сложные тайны"
+en_description = "The magical creature known as Edinoriska combines the grace and mystery of a unicorn with the cunning and shrewdness of a fox. On its front forehead is a massive unicorn horn surrounded by fluffy fox ears. The Edinoriska has amazing wisdom and intuition, capable of unraveling the most complex mysteries"
+father = "Лиса"
+mother = "Единорог"
+enabled = false

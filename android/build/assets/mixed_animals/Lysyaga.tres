@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Lysyaga.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Лисяга"
+en_name = "Lysyaga"
+description = "Лисяга — загадочное создание с гибким телом лисы и яркой окраской лягушки. У Лисяги ловкость лисы и плавность движений лягушки, что делает ее уникальным существом в лесной чаще. Она обожает скакать по веткам деревьев, плескаться в прудах и изучать тайны ночной природы"
+en_description = "Lysyaga is a mysterious creature with the flexible body of a fox and the bright coloring of a frog. Lysyaga has the agility of a fox and the fluidity of a frog, making her a unique creature in the forest. She loves hopping on tree branches, splashing in ponds and exploring the mysteries of nighttime nature"
+father = "Лиса"
+mother = "Лягушка"
+enabled = false

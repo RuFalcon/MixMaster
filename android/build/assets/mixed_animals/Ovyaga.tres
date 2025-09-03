@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Ovyaga.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Овяга"
+en_name = "Owyaga"
+description = "У Овяги мягкие ушки овцы, но она также обладает круглыми и выразительными глазами лягушки. Овяга обладает удивительной способностью прыгать на длинные расстояния, как настоящая лягушка, но также любит погружаться в мышечные заросли и пастбища, как настоящая овца"
+en_description = "Owyaga has the soft ears of a sheep, but she also has the round and expressive eyes of a frog. Owyaga has the amazing ability to jump long distances like a real frog, but also loves to dive into muskrats and pastures like a real sheep"
+father = "Лягушка"
+mother = "Овца"
+enabled = false

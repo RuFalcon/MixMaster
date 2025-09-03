@@ -1,0 +1,289 @@
+[gd_scene load_steps=17 format=2]
+
+[ext_resource path="res://scripts/home.gd" type="Script" id=1]
+[ext_resource path="res://fonts/ShantellSans-VariableFont_BNCE,INFM,SPAC,wght.ttf" type="DynamicFontData" id=2]
+[ext_resource path="res://sprites/background.jpg" type="Texture" id=3]
+[ext_resource path="res://sprites/AskFriendsPNG 1.png" type="Texture" id=4]
+[ext_resource path="res://sprites/SoundOnPNG 1.png" type="Texture" id=5]
+[ext_resource path="res://sprites/CoinSack 1.png" type="Texture" id=6]
+[ext_resource path="res://sprites/GreenButton.png" type="Texture" id=7]
+[ext_resource path="res://sprites/PinkButton.png" type="Texture" id=8]
+[ext_resource path="res://sprites/SoundOffPNG 1.png" type="Texture" id=9]
+[ext_resource path="res://sound/joystick.mp3" type="AudioStream" id=10]
+[ext_resource path="res://fonts/shantell.tres" type="DynamicFont" id=11]
+[ext_resource path="res://yandex-ads-lib/yandex_ads.gd" type="Script" id=12]
+
+[sub_resource type="DynamicFont" id=1]
+size = 48
+outline_size = 2
+font_data = ExtResource( 2 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 48
+outline_size = 2
+font_data = ExtResource( 2 )
+
+[sub_resource type="StyleBoxFlat" id=3]
+bg_color = Color( 1, 1, 1, 1 )
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="DynamicFont" id=4]
+size = 32
+font_data = ExtResource( 2 )
+
+[node name="home" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 1 )
+main_scene = "res://scenes/main.tscn"
+arena_scene = "res://scenes/arena.tscn"
+sound_on_texture = ExtResource( 5 )
+sound_off_texture = ExtResource( 9 )
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 3 )
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 32.0
+margin_top = 40.0
+margin_right = -32.0
+margin_bottom = -40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+margin_right = 1016.0
+margin_bottom = 1840.0
+custom_constants/separation = 60
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+margin_right = 1016.0
+margin_bottom = 132.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+margin_right = 865.0
+margin_bottom = 132.0
+grow_horizontal = 0
+size_flags_horizontal = 3
+
+[node name="CoinsImage" type="TextureRect" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer"]
+margin_right = 132.0
+margin_bottom = 132.0
+texture = ExtResource( 6 )
+
+[node name="Score" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer"]
+margin_left = 136.0
+margin_top = 33.0
+margin_right = 170.0
+margin_bottom = 98.0
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_outline_modulate = Color( 1, 1, 1, 1 )
+custom_fonts/font = SubResource( 1 )
+text = "0"
+
+[node name="SoundButton" type="TextureButton" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+margin_left = 869.0
+margin_right = 1016.0
+margin_bottom = 132.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource( 5 )
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer"]
+margin_left = 97.0
+margin_top = 192.0
+margin_right = 919.0
+margin_bottom = 665.0
+size_flags_horizontal = 4
+texture = ExtResource( 4 )
+
+[node name="Buttons" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+margin_top = 725.0
+margin_right = 1016.0
+margin_bottom = 925.0
+alignment = 1
+
+[node name="CreateButton" type="TextureButton" parent="MarginContainer/VBoxContainer/Buttons"]
+margin_left = 263.0
+margin_right = 753.0
+margin_bottom = 200.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource( 7 )
+
+[node name="CreateButtonLabel" type="Label" parent="MarginContainer/VBoxContainer/Buttons/CreateButton"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_default_cursor_shape = 2
+size_flags_horizontal = 4
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_outline_modulate = Color( 1, 1, 1, 1 )
+custom_colors/font_color_shadow = Color( 1, 1, 1, 1 )
+custom_fonts/font = SubResource( 2 )
+text = "СОЗДАТЬ"
+align = 1
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ArenaButton" type="TextureButton" parent="MarginContainer/VBoxContainer/Buttons"]
+visible = false
+margin_left = 510.0
+margin_right = 1000.0
+margin_bottom = 200.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource( 8 )
+
+[node name="ArenaButtonLabel" type="Label" parent="MarginContainer/VBoxContainer/Buttons/ArenaButton"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_default_cursor_shape = 2
+size_flags_horizontal = 4
+custom_colors/font_color = Color( 1, 1, 1, 1 )
+custom_colors/font_outline_modulate = Color( 1, 1, 1, 1 )
+custom_colors/font_color_shadow = Color( 1, 1, 1, 1 )
+custom_fonts/font = SubResource( 2 )
+text = "НА АРЕНУ"
+align = 1
+valign = 1
+
+[node name="LeaderboardPanel" type="Panel" parent="MarginContainer/VBoxContainer"]
+visible = false
+margin_left = 96.0
+margin_top = 985.0
+margin_right = 920.0
+margin_bottom = 1865.0
+rect_min_size = Vector2( 824, 880 )
+rect_pivot_offset = Vector2( 412, 440 )
+size_flags_horizontal = 4
+size_flags_vertical = 4
+custom_styles/panel = SubResource( 3 )
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/LeaderboardPanel"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_top = 8.0
+custom_constants/separation = 32
+
+[node name="LeaderboardLabel" type="Label" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer"]
+margin_left = 107.0
+margin_right = 716.0
+margin_bottom = 129.0
+size_flags_horizontal = 4
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = ExtResource( 11 )
+text = "Топ игроков"
+align = 1
+valign = 1
+
+[node name="LeaderbordContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer"]
+margin_top = 161.0
+margin_right = 824.0
+margin_bottom = 853.0
+custom_constants/separation = 28
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer/LeaderbordContainer"]
+margin_right = 824.0
+margin_bottom = 44.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 4 )
+text = "1. Максим Соколов - 2400"
+align = 1
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer/LeaderbordContainer"]
+margin_top = 72.0
+margin_right = 824.0
+margin_bottom = 116.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 4 )
+text = "2. Пользователь скрыт - 1700"
+align = 1
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer/LeaderbordContainer"]
+margin_top = 144.0
+margin_right = 824.0
+margin_bottom = 188.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 4 )
+text = "3. Пользователь скрыт - 1700"
+align = 1
+
+[node name="Label4" type="Label" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer/LeaderbordContainer"]
+margin_top = 216.0
+margin_right = 824.0
+margin_bottom = 260.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 4 )
+text = "4. Пользователь скрыт - 1700"
+align = 1
+
+[node name="Label5" type="Label" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer/LeaderbordContainer"]
+margin_top = 288.0
+margin_right = 824.0
+margin_bottom = 332.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 4 )
+text = "5. Пользователь скрыт - 1700"
+align = 1
+
+[node name="Label6" type="Label" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer/LeaderbordContainer"]
+margin_top = 360.0
+margin_right = 824.0
+margin_bottom = 404.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 4 )
+text = "6. Пользователь скрыт - 1700"
+align = 1
+
+[node name="Label7" type="Label" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer/LeaderbordContainer"]
+margin_top = 432.0
+margin_right = 824.0
+margin_bottom = 476.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 4 )
+text = "7. Пользователь скрыт - 1700"
+align = 1
+
+[node name="Label8" type="Label" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer/LeaderbordContainer"]
+margin_top = 504.0
+margin_right = 824.0
+margin_bottom = 548.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 4 )
+text = "8. Пользователь скрыт - 1700"
+align = 1
+
+[node name="Label9" type="Label" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer/LeaderbordContainer"]
+margin_top = 576.0
+margin_right = 824.0
+margin_bottom = 620.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 4 )
+text = "9. Пользователь скрыт - 1700"
+align = 1
+
+[node name="Label10" type="Label" parent="MarginContainer/VBoxContainer/LeaderboardPanel/VBoxContainer/LeaderbordContainer"]
+margin_top = 648.0
+margin_right = 824.0
+margin_bottom = 692.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 4 )
+text = "10. Пользователь скрыт - 1700"
+align = 1
+
+[node name="ButtonClick" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource( 10 )
+volume_db = 24.0
+
+[node name="YandexAds" type="Node" parent="."]
+script = ExtResource( 12 )
+banner_id = "R-M-11264269-1"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/SoundButton" to="." method="_on_SoundButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Buttons/CreateButton" to="." method="_on_CreateButton_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Buttons/ArenaButton" to="." method="_on_ArenaButton_pressed"]
+[connection signal="banner_loaded" from="YandexAds" to="." method="_on_YandexAds_banner_loaded"]

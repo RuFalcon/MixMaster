@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Krolyara.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Кроляра"
+en_name = "Crolyara"
+description = "Этот уникальный зверек — настоящий мастер по лазанью и прыжкам. Он проводит дни, ловко перепрыгивая с ветки на ветку, словно воздушный акробат. Его острые коготки помогают крепко держаться за кору деревьев, а быстрые лапки — мгновенно уноситься в безопасное укрытие. Кроляра обожает сочные листья эвкалипта и свежие овощи"
+en_description = "This unique animal is a true master of climbing and jumping. He spends his days deftly jumping from branch to branch like an aerial acrobat. His sharp claws help him to hold on tightly to the bark of trees, and fast paws - instantly carried away to a safe hiding place. The Crolyara loves juicy eucalyptus leaves and fresh vegetables"
+father = "Коала"
+mother = "Кролик"
+enabled = false

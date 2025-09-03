@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Cypolis.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Цыполис"
+en_name = "Cypolis"
+description = "Цыполис сочетает в себе милую игривость цыплёнка с хитростью и грацией лисы. Цыполис обитает в таинственных лесах и на зелёных полях. Он обожает прятаться среди кустов и проводить время в игре с друзьями, используя свою ловкость и ум. Его крылышки позволяют ему делать небольшие прыжки, а пушистый мех защищает от холода."
+en_description = "The Cypolis combines the cute playfulness of a chicken with the cunning and grace of a fox. Cypolis lives in mysterious forests and green fields. He loves to hide among the bushes and spend time playing with his friends, using his agility and intelligence. His wings allow him to make small jumps and his fluffy fur protects him from the cold."
+father = "Цыплёнок"
+mother = "Лиса"
+enabled = false

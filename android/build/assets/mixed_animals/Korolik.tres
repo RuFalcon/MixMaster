@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Korolik.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Королик"
+en_name = ""
+description = "Королик — необычное существо, сочетающее в себе черты коровы и кролика. У Королика тело покрыто мягкой коричнево-белой шерстью, как у коровы, но при этом он имеет длинные уши и пушистый хвост, как у кролика. Этот гибрид обладает спокойным и дружелюбным характером коровы, но при этом он ловок и прыгуч, как кролик"
+en_description = "Korolik is an unusual creature that combines the features of a cow and a rabbit. The Korolik has a body covered with soft brown and white fur like a cow, but has long ears and a fluffy tail like a rabbit. This hybrid has the calm and friendly personality of a cow, but is agile and hopping like a rabbit"
+father = "Корова"
+mother = "Кролик"
+enabled = false

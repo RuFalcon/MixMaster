@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Svinola.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Свинола"
+en_name = "Svinola"
+description = "Свинола выглядит как очаровательный пушистый мишка с мягкой серой шерстью коалы, но с милым розовым пятнышком на носу и коротким хвостиком, напоминающим хвостик свиньи. Эта милая смесь коалы и свиньи — настоящий гурман! Днем она любит лазать по деревьям, обгрызая свежие листья и наслаждаясь зеленью"
+en_description = "The Svinola looks like an adorable fluffy bear with soft gray koala fur, but with a cute pink spot on his nose and a short tail that resembles a pig's tail. This cute koala/pig mix is a real foodie! During the day she likes to climb trees, nibbling on fresh leaves and enjoying the greenery"
+father = "Коала"
+mother = "Свинья"
+enabled = false

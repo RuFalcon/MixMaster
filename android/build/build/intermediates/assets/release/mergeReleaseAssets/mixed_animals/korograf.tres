@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/korograf.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Корограф"
+en_name = ""
+description = "Корограф великолепно сбалансирован. Он обладает элегантностью и грацией жирафа, но в то же время сохраняет стабильность и спокойствие коровы. Его глаза, полные мудрости и доброты, притягивают внимание и заставляют улыбнуться каждого, кто видит его"
+en_description = "The Korograf is superbly balanced. He has the elegance and grace of a giraffe, but at the same time retains the stability and calmness of a cow. His eyes, full of wisdom and kindness, attract attention and make everyone who sees him smile"
+father = "Корова"
+mother = "Жираф"
+enabled = false

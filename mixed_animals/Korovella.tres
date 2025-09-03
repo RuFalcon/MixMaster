@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Korovella.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Коровелла"
+en_name = "Korovella"
+description = "Коровелла сочетает в себе пёстрое оперение синицы с мягкой шерсткой и пятнами коровы. У него есть крылышки синицы и маленькие рожки коровы. Коровелла обитает на цветущих лугах и в уютных пастбищах, где весело летает от цветка к цветку и жует травку. Она добрая и любознательная, всегда готова к новым приключениям и весёлым играм"
+en_description = "The Korovella combines the colorful plumage of a tit with the soft fur and spots of a cow. It has the wings of a tit and the little horns of a cow. The Korovella lives in flowering meadows and cozy pastures, where it flies merrily from flower to flower and chews grass. She is kind and inquisitive, always ready for new adventures and fun games"
+father = "Синица"
+mother = "Корова"
+enabled = false

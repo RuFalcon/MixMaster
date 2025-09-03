@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Grifon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Грифон"
+en_name = "Gryphon"
+description = "Грифон сочетает в себе пушистую шерстку кота с ярким оперением синицы. У него есть большие любопытные глаза кота и лёгкие крылышки синицы. Грифон обитает в уютных гнёздах на деревьях и на солнечных лужайках, где весело прыгает и ловко летает. Он ласковый и игривый, всегда готов к новым приключениям и забавам"
+en_description = "Gryphon combines the fluffy fur of a cat with the colorful plumage of a tit. It has the large, curious eyes of a cat and the light wings of a tit. Gryphon lives in cozy nests in trees and on sunny lawns, where he jumps merrily and flies nimbly. He is affectionate and playful, always ready for new adventures and fun"
+father = "Синица"
+mother = "Кот"
+enabled = false

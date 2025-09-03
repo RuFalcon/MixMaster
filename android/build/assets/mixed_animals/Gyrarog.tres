@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Gyrarog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жирарог"
+en_name = "Girarog"
+description = "Представляем Жирарога — сказочное создание, которое сочетает величие жирафа и волшебство единорога! Жирарог имеет длинную шею и стройное тело жирафа, но его голова украшена сверкающим рогом единорога. Жирарог обитает в зачарованных лесах и на мистических лугах, где его рог излучает мягкое сияние, освещающее путь даже в самые тёмные ночи"
+en_description = "Introducing the Girarog, a fabulous creature that combines the majesty of a giraffe with the magic of a unicorn! The Girarog has the long neck and slender body of a giraffe, but his head is adorned with a sparkling unicorn horn. The Girarog lives in enchanted forests and mystical meadows, where its horn emits a soft glow that lights the way even on the darkest of nights"
+father = "Жираф"
+mother = "Единорог"
+enabled = false

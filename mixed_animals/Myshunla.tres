@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Myshunla.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Мышинла"
+en_name = "Moushinla"
+description = "Этот волшебный зверёк сочетает в себе мягкую шерсть и длинный хвост мыши с полосатым тельцем и усиками пчелы. У него есть маленькие ушки мыши и лёгкие крылья пчелы. Мышинла обитает в уютных норках и среди цветущих лугов, где она собирает нектар с цветов и ловко прячется от врагов. Она игрива и любознательна, всегда готова к приключениям и новым открытиям"
+en_description = "This magical animal combines the soft fur and long tail of a mouse with the striped body and antennae of a bee. It has small mouse ears and light bee wings. Moushinla lives in cozy dens and among flowering meadows, where she collects nectar from flowers and cleverly hides from enemies. She is playful and inquisitive, always ready for adventure and new discoveries"
+father = "Пчела"
+mother = "Мышь"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pchelonot.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пчелонот"
+en_name = "Pchelonot"
+description = "Пчелонот сочетает в себе пушистую шерсть енота с полосатым тельцем и усиками пчелы. У него есть острый нюх енота и легкие крылья пчелы. С ним каждый день становится настоящим приключением, полным веселья и удивления!"
+en_description = "The Pchelonot combines the fluffy fur of a raccoon with the striped body and antennae of a bee. He has the keen nose of a raccoon and the light wings of a bee. With him, every day becomes a real adventure full of fun and wonder!"
+father = "Пчела"
+mother = "Енот"
+enabled = false

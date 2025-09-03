@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Koaslon.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Коаслон"
+en_name = "Koaslon"
+description = "Этот гибрид обладает удивительным сочетанием мудрости и спокойствия слона с мягкостью и пушистостью коалы. Коаслон имеет массивное тело и мощные лапы слона, но при этом его мордашка украшена милыми и пушистыми ушками коалы. Коаслон очень дружелюбен и обладает темными глазами, полными мудрости и доброты"
+en_description = "This hybrid has the amazing combination of the wisdom and calmness of an elephant with the softness and fluffiness of a koala. Koaslon has the massive body and powerful paws of an elephant, yet his face is adorned with the cute and fluffy ears of a koala. Koaslon is very friendly and has dark eyes full of wisdom and kindness"
+father = "Слон"
+mother = "Коала"
+enabled = false

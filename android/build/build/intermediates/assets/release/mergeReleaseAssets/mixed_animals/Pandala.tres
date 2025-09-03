@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pandala.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пандала"
+en_name = "Pandala"
+description = "Пандала сочетает в себе мягкую черно-белую шерсть панды с полосатым тельцем и усиками пчелы. Пандала обитает в густых бамбуковых лесах и на цветущих полянах, где она собирает нектар с цветов и миллионы цветущих бамбуков. Она мягкая и любопытная, всегда рада новым приключениям и веселым играм"
+en_description = "The Pandala combines the soft black and white fur of a panda with the striped body and antennae of a bee. Pandala lives in dense bamboo forests and flowering meadows where she collects nectar from flowers and millions of blooming bamboos. She is soft and curious, always excited for new adventures and fun games"
+father = "Пчела"
+mother = "Панда"
+enabled = false

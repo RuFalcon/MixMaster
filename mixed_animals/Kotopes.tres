@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Kotopes.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Котопёс"
+en_name = "CatDog"
+description = "Единственный в мире малыш котопес"
+en_description = "The world's only baby CatDog"
+father = "Кот"
+mother = "Собака"
+enabled = false

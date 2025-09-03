@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/trombon.mp3-3deec11c61ceb002ecd9534ad567fe1b.mp3str"
+
+[deps]
+
+source_file="res://sound/trombon.mp3"
+dest_files=[ "res://.import/trombon.mp3-3deec11c61ceb002ecd9534ad567fe1b.mp3str" ]
+
+[params]
+
+loop=false
+loop_offset=0

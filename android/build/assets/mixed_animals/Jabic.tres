@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Jabic.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Жабик"
+en_name = "Gabic"
+description = "Жабик сочетает в себе пестрое оперение синицы с кожистой текстурой и пушистыми лапками лягушки. У Жабика крылышки синицы и длинный, гибкий язык лягушки. Жабик обитает в волшебных тропических лесах, где расцветают яркие цветы и буйствуют растения. Его язык лягушки помогает ей ловко поймать насекомых, а яркое оперение синицы защищает от врагов"
+en_description = "Gabic combines the colorful plumage of a tit with the leathery texture and fluffy legs of a frog. Gabic has the wings of a tit and the long, flexible tongue of a frog. Gabic lives in a magical rainforest where brightly colored flowers bloom and plants flourish. His frog tongue helps him catch insects, and the tit's bright plumage protects him from enemies"
+father = "Синица"
+mother = "Лягушка"
+enabled = false

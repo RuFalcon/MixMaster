@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovira.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Совира"
+en_name = "Sowira"
+description = "Совира — это удивительный гибрид, сочетающий в себе величественность жирафа и загадочность совы. Совира ведет ночной образ жизни, бесшумно скользя по воздуху и исследуя окрестности с высоты. Его зрение и слух позволяют ему замечать малейшие движения в траве и даже слышать шорохи на значительном расстоянии"
+en_description = "Sowira is an amazing hybrid that combines the majesty of a giraffe with the mystery of an owl. Sowira is nocturnal, silently gliding through the air and exploring its surroundings from above. Its eyesight and hearing allow it to detect the slightest movement in the grass and even hear rustles at a considerable distance"
+father = "Жираф"
+mother = "Сова"
+enabled = false

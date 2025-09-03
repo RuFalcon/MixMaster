@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pandyshka.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пандышка"
+en_name = "Pandyshka"
+description = "Пандышка обладает плюшевым пушистым мехом, украшенным черными и белыми полосками, как у настоящей панды. Но вместо большой и неуклюжей пандовой морды у неё есть маленькая роскошная мышиная мордашка, украшенная белым носиком и острыми ушками. Этот маленький гибрид полон жизненной энергии и любопытства"
+en_description = "Pandyshka has plush fluffy fur decorated with black and white stripes, just like a real panda. But instead of a big and clumsy panda face, she has a small, gorgeous mouse face adorned with a white spout and pointy ears. This little hybrid is full of vitality and curiosity"
+father = "Мышь"
+mother = "Панда"
+enabled = false

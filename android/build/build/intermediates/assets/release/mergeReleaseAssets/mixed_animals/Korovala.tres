@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Korovala.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Коровала"
+en_name = "Korowala"
+description = "Его пушистая серая шерсть украшена яркими пятнами, напоминающими пальмовые листья, и его большие круглые глаза смотрят на мир с любопытством. Коровала обладает мягкой и приятной шерстью коалы и привычкой лазить и кушать листья, как у коалы. Он любит проводить время, вися на ветвях деревьев, наблюдая за окружающей природой"
+en_description = "His fluffy gray fur is decorated with brightly colored spots that resemble palm leaves, and his large round eyes look at the world with curiosity. Korowala has the soft and cuddly coat of a koala and a koala-like habit of climbing and eating leaves. He likes to spend his time hanging on tree branches, observing the nature around him"
+father = "Корова"
+mother = "Коала"
+enabled = false

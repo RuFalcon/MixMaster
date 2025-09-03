@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Enolen.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Енолен"
+en_name = "Enolen"
+description = "Его шерсть имеет плавный оттенок оленьей окраски с яркими полосами, характерными для енотов. Его копытца изящны и грациозны, позволяя ему бесшумно перемещаться сквозь густые леса, как настоящий олень. В то же время, его изогнутый хвост со знаменитыми черными и белыми полосками придает ему игривость и хитрость енота"
+en_description = "His coat is a smooth shade of fawn coloring with the bright stripes characteristic of raccoons. His hooves are graceful and graceful, allowing him to move silently through dense forests like a true deer. At the same time, his curved tail with its famous black and white stripes gives him the playfulness and cunning of a raccoon"
+father = "Олень"
+mother = "Енот"
+enabled = false

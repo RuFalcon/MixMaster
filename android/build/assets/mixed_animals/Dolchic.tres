@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Dolchic.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Дольчик"
+en_name = "Dolchik"
+description = "Дольчик сочетает в себе нежность и игривость цыплёнка с грацией и изяществом дельфина. У Дольчика пушистые перышки и гладкая, блестящая кожа дельфина, а его лапки превращены в мощные плавники. Дольчик обитает в мире океанских глубин и светлых небес. Он обожает плавать в синих водах, показывая красивые прыжки и играя с морскими друзьями"
+en_description = "Dolchik combines the tenderness and playfulness of a chick with the grace and elegance of a dolphin. Dolchik has the fluffy feathers and smooth, shiny skin of a dolphin, and his feet are transformed into powerful fins. Dolchik lives in a world of ocean depths and bright skies. He loves swimming in the blue waters, showing beautiful jumps and playing with his sea friends"
+father = "Цыплёнок"
+mother = "Дельфин"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Korovon.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Коровон"
+en_name = "Korovon"
+description = "Коровон собрал в себе могучую силу слона и уютное обаяние коровы. Его массивное тело украшено шерстью с характерными узорами слона, а его мудрые глаза испускают доброту и мудрость. Коровон обладает уникальными способностями — она может мягко проводить время с другими животными на пастбище, делясь со всеми своей умиротворяющей энергией"
+en_description = "Korovon has gathered the mighty strength of an elephant and the cozy charm of a cow. Its massive body is adorned with wool with distinctive elephant patterns, and its wise eyes emit kindness and wisdom. The Korovon has unique abilities - it can gently spend time with other animals in the pasture, sharing its calming energy with everyone else"
+father = "Корова"
+mother = "Слон"
+enabled = false

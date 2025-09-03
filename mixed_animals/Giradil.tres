@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Giradil.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Жирадил"
+en_name = "Giradile"
+description = "Жирадил обитает в тёплых тропических лесах, где он бродит по высоким деревьям, пожирая сочные листья, и плавает в озерах, избегая хищников. Он любит наблюдать за окружающим миром сверху и подружиться с разными обитателями джунглей"
+en_description = "The Giradile lives in warm rainforests where he roams tall trees, devouring succulent leaves, and swims in lakes to avoid predators. He likes to observe his surroundings from above and make friends with different jungle creatures"
+father = "Крокодил"
+mother = "Жираф"
+enabled = false

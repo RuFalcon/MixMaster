@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Delmish.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Дельмыш"
+en_name = "Delmysh"
+description = "Представь себе Дельмыша – загадочное создание, вдохновленное нежным грациозным движением дельфина и умным, хитрым взглядом мыши. Его тело обладает гибкостью и ловкостью дельфина, позволяя ему плавно скользить в воде и выполнять сложные трюки. Но его ушки и мордочка напоминают о его мышиной природе"
+en_description = "Imagine Delmysh, a mysterious creature inspired by the gentle graceful movement of a dolphin and the intelligent, cunning gaze of a mouse. His body has the flexibility and agility of a dolphin, allowing him to glide smoothly in the water and perform intricate tricks. But his ears and muzzle remind you of his mouse nature"
+father = "Дельфин"
+mother = "Мышь"
+enabled = false

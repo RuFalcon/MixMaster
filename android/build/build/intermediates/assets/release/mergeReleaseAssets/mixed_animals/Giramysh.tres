@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Giramysh.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жирамышь"
+en_name = "Gyramysh"
+description = "Жирамышь — это удивительный гибрид, сочетающий в себе грацию жирафа и остроумие мыши. У этого существа высокая и изящная шея жирафа, покрытая короткой мягкой шерстью, а его голова украшена крупными ушами и крошечным носиком, характерными для мыши"
+en_description = "The Gyramysh is an amazing hybrid that combines the grace of a giraffe with the wit of a mouse. This creature has a tall and graceful giraffe neck covered with short, soft fur, and its head is adorned with large ears and a tiny spout, characteristic of a mouse"
+father = "Жираф"
+mother = "Мышь"
+enabled = false

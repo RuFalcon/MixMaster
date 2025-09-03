@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Gromobaka.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Громобака"
+en_name = "Gromobaka"
+description = "Представь себе чудесное существо — гибрид медведя и собаки! Этот мишка-собака имеет пушистую коричневую шерсть, как у медведя, и дружелюбную мордочку, как у собаки. У него есть милые ушки и хвостик, который весело виляет, когда он рад. Он любит играть в мяч и бегать по лесу, разыскивая приключения"
+en_description = "Imagine a marvelous creature - a bear and dog hybrid! This dog bear has fluffy brown fur like a bear and a friendly face like a dog. He has cute ears and a tail that wags merrily when he is happy. He loves to play ball and run through the woods looking for adventures"
+father = "Медведь"
+mother = "Собака"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Slopan.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Слопан"
+en_name = "Slopan"
+description = "Этот загадочный гибрид сочетает в себе мягкость и ловкость панды с величественностью и силой слона. Слопан любит проводить время в бамбуковых рощах, играя и кушая листья, но он также способен показать свою силу и могущество, когда дело доходит до защиты своей семьи или друзей"
+en_description = "This enigmatic hybrid combines the gentleness and agility of a panda with the majesty and strength of an elephant. Slopan loves to spend time in bamboo groves playing and eating leaves, but he is also able to show his strength and power when it comes to protecting his family or friends"
+father = "Слон"
+mother = "Панда"
+enabled = false

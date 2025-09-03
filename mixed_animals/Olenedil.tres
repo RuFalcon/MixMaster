@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Olenedil.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Оленедил"
+en_name = "Olendil"
+description = "Этот удивительный зверь сочетает в себе мощное тело и чешуйчатую кожу крокодила с изящными рогами и грациозной походкой оленя. У него есть острые зубы крокодила и великолепные рога оленя. Оленедил обитает в тёплых болотистых местах и на зелёных лугах, где он находит вкусную траву и купается в прохладных ручьях. Он любит прыгать по лугам и исследовать лесные тропинки."
+en_description = "This amazing animal combines the powerful body and scaly skin of a crocodile with the graceful horns and graceful gait of a deer. It has the sharp teeth of a crocodile and the magnificent antlers of a deer. The Olendil lives in warm marshy areas and green meadows, where he finds tasty grass and bathes in cool streams. He likes to jump in meadows and explore forest paths."
+father = "Крокодил"
+mother = "Олень"
+enabled = false

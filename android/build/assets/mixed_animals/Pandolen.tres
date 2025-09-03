@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pandolen.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пандолен"
+en_name = "Pandolen"
+description = "Пандолены — это духи леса, которые воплощают в себе гармонию и спокойствие природы. Они ласковы и игривы, но в то же время умны и внимательны. Их заботливый взгляд и тихий ход вызывают чувство безопасности и умиротворения. Эти создания часто находятся в окружении бамбуковых рощ, где они наслаждаются спокойствием и тишиной природы"
+en_description = "Pandolens are the spirits of the forest that embody the harmony and tranquility of nature. They are affectionate and playful, yet intelligent and considerate. Their caring gaze and quiet walk evoke a sense of security and peace. These creatures are often found surrounded by bamboo groves where they enjoy the peace and quiet of nature"
+father = "Олень"
+mother = "Панда"
+enabled = false

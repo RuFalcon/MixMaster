@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Klepa.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Клёпа"
+en_name = "Klopa"
+description = "У Клёпы пушистая шерстка и мягкие перышки, а её ушки украшены пушистыми ушками коалы, которые напоминают маленькие цветочки. Клёпа обитает в уютных лесах и на деревьях, обнимаясь с ветками и прячась в мягких объятиях листвы. Она обожает играть в лесу и кушать сочные листья, а её мягкий мех приносит тепло и уют в холодные вечера"
+en_description = "She has fluffy fur and soft feathers, and her ears are decorated with fluffy koala ears that look like little flowers. Klopa lives in cozy forests and trees, hugging branches and hiding in the soft embrace of leaves. She loves to play in the forest and eat the juicy leaves, and her soft fur brings warmth and coziness in the cold evenings"
+father = "Цыплёнок"
+mother = "Коала"
+enabled = false

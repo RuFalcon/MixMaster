@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Slonelf.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Слонельф"
+en_name = "Slonelf"
+description = "Этот фантастический гибрид дельфина и слона — мудрый и весёлый защитник океанских глубин и сухих просторов. Его слоновьи уши помогают ему слышать самые тихие шепоты океана, а плавники подобны лепесткам цветка, позволяя Слонельфу плавать с изяществом и грацией. Он обладает уникальной способностью говорить с морскими созданиями и заботиться о них"
+en_description = "This fantastic dolphin/elephant hybrid is a wise and cheerful protector of the ocean depths and dry expanses. His elephant ears help him hear the ocean's softest whispers and his fins are like flower petals, allowing him to swim with grace and elegance. He has the unique ability to talk to and care for the creatures of the sea"
+father = "Дельфин"
+mother = "Слон"
+enabled = false

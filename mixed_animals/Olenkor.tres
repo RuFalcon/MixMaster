@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Olenkor.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Оленкор"
+en_name = "Olenkor"
+description = "Оленкор сочетает в себе грацию оленя с мягкостью и дружелюбием коровы. У Оленкора изящные рога оленя, дополняющие его пушистый рыжеватый мех коровы. Оленкор обожает проводить время как на просторных лугах, так и в глубоких лесах. Его стремление к свободе и природной гармонии делает его отличным спутником для приключений и исследований"
+en_description = "Olenkor combines the grace of a deer with the softness and friendliness of a cow. Olenkor has graceful reindeer antlers that complement his fluffy, reddish cow fur. Olenkor loves to spend time in both spacious meadows and deep forests. His desire for freedom and natural harmony makes him the perfect companion for adventure and exploration"
+father = "Корова"
+mother = "Олень"
+enabled = false

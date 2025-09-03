@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Ovcesvin.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Овцесвин"
+en_name = "Ovcesvin"
+description = "Овцесвин, забавный гибрид со спокойным характером свиньи и пушистым теплым мехом овцы. Его мордочка похожа на свинью, но ушки и шерсть напоминают овцу. Он любит проводить время в стаде, но также находит удовольствие в прогулках по полям, заглядывая в каждый уголок, как настоящая овца"
+en_description = "A Ovcesvin, a funny hybrid with the calm personality of a pig and the fluffy warm fur of a sheep. His muzzle looks like a pig, but his ears and coat resemble a sheep. He loves to spend time in the herd, but also finds pleasure in walking through the fields, peeking into every corner like a real sheep"
+father = "Свинья"
+mother = "Овца"
+enabled = false

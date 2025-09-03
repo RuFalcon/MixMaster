@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Koadelf.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Коадельф"
+en_name = "Coadelphus"
+description = "Представь себе Коадельфа – волшебное существо, которое объединяет в себе нежность и легкость коалы с игривостью и изяществом дельфина. Его мягкая и пушистая шерсть напоминает о комфорте и уюте, а гибкий, стройный туловище с плавниками позволяет ему свободно путешествовать под водой"
+en_description = "Imagine Coadelphus, a magical creature that combines the gentleness and lightness of a koala with the playfulness and grace of a dolphin. Its soft and fluffy fur reminds you of comfort and coziness, and its flexible, slender torso with fins allows it to travel freely underwater"
+father = "Дельфин"
+mother = "Коала"
+enabled = false

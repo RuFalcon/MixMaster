@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Lyagulen.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Лягулен"
+en_name = "Lyagulen"
+description = "Лягулен — создание с удивительной способностью приспосабливаться к различным средам. Его тело имеет форму оленя, но с покровом кожи, подобной лягушачьей. Его глаза, окруженные мягкими ушами оленя, наполнены умом. А его ноги украшены изящными плавниками. Лягулен обладает уникальной способностью прыгать и плавать одновременно"
+en_description = "The Lyagulen is a creature with an amazing ability to adapt to different environments. Its body is shaped like a deer, but with a covering of frog-like skin. His eyes, surrounded by soft deer ears, are filled with intelligence. And its legs are adorned with graceful fins. The Lyagulen has the unique ability to jump and swim at the same time"
+father = "Олень"
+mother = "Лягушка"
+enabled = false

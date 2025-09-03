@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Edinomed.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Единомед"
+en_name = "Edinomed"
+description = "Представь себе волшебное существо — гибрид медведя и единорога, которого зовут Единомед. Единомед обитает в густом лесу, где он защищает мир и добро своим могущественным рогом. Он любит играть с другими зверьками и помогать им в трудные минуты"
+en_description = "Imagine a magical creature - a hybrid of a bear and a unicorn called Edinomed. Edinomed lives in a dense forest where he protects peace and goodness with his powerful horn. He loves to play with other animals and help them in times of need"
+father = "Медведь"
+mother = "Единорог"
+enabled = false

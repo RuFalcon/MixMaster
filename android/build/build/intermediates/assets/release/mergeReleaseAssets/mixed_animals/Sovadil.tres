@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Sovadil.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Совадил"
+en_name = "Sovadil"
+description = "Этот удивительный зверь сочетает в себе острые зубы и крепкие лапы крокодила с мудрыми глазами и пушистым оперением совы. Совадил обитает в глубоких лесах, где он охотится на ночных насекомых и плавает в тихих речках. Он обладает мудростью совы и хитростью крокодила, что помогает ему выживать в дикой природе"
+en_description = "This amazing animal combines the sharp teeth and strong paws of a crocodile with the wise eyes and fluffy plumage of an owl. Sovadil lives in deep forests where it hunts nocturnal insects and swims in quiet rivers. He has the wisdom of an owl and the cunning of a crocodile, which helps him survive in the wilderness"
+father = "Крокодил"
+mother = "Сова"
+enabled = false

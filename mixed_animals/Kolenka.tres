@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Kolenka.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Коленька"
+en_name = "Kolenka"
+description = "Этот гибрид обладает пушистой шерстью и изящной фигурой оленя, а также мягкими ушками и носиком коалы. Коленька — мудрое и спокойное создание, которое обитает где-то между ветками деревьев и под небесами. Его большие, нежные глаза свидетельствуют о его доброй и миролюбивой природе, а его пушистая шерсть защищает от холодов и суровости мира"
+en_description = "This hybrid has the fluffy fur and graceful figure of a reindeer, as well as the soft ears and nose of a koala. Kolenka is a wise and calm creature who dwells somewhere between the branches of the trees and under the heavens. His large, gentle eyes testify to his kind and peaceful nature, and his fluffy fur protects him from the cold and harshness of the world"
+father = "Олень"
+mother = "Коала"
+enabled = false

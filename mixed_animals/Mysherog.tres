@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Mysherog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Мышерог"
+en_name = "Mousetorn"
+description = "Представьте себе Мышерога — магического создания, обладающего невероятной красотой и удивительной изящностью. Мышерог путешествует по миру с помощью своего магического рога, преодолевая препятствия и помогая другим животным"
+en_description = "Imagine the Mousetorn, a magical creature of incredible beauty and amazing grace. The Mousetorn travels the world with his magical horn, overcoming obstacles and helping other animals"
+father = "Мышь"
+mother = "Единорог"
+enabled = false

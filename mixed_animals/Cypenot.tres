@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Cypenot.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Цыпенот"
+en_name = "Cypenot"
+description = "Цыпенот сочетает в себе нежность и робкость цыплёнка с ловкостью и хитростью енота. У Цыпенота маленький клюв и пушистая шерсть енота, а его маленькие лапки позволяют ему легко перемещаться по лесу. Цыпенот живёт в уютной норке среди густых деревьев и играет с маленькими енотятами. Он обожает исследовать окружающую природу и собирать ягоды"
+en_description = "Cypenot combines the gentleness and timidity of a chicken with the agility and cunning of a raccoon. Cypenot has a small beak and fluffy raccoon fur, and his small feet allow him to move easily through the forest. Cypenot lives in a cozy burrow among dense trees and plays with little raccoons. He loves to explore his surroundings and pick berries"
+father = "Цыплёнок"
+mother = "Енот"
+enabled = false

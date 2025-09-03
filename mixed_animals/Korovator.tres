@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Korovator.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Короватор"
+en_name = "Korovator"
+description = "Этот волшебный зверёк сочетает в себе острое зубастое пастью крокодила с мощным телом и пятнистой шерстью коровы. У него есть зубы крокодила и рога коровы. Короватор обитает в тёплых болотистых местах и на зелёных лугах, где он пасётся и купается. Он любит прогуливаться по полям и исследовать окружающую природу"
+en_description = "This magical animal combines the sharp-toothed mouth of a crocodile with the powerful body and spotted fur of a cow. It has crocodile teeth and cow horns. The Korovator lives in warm marshy areas and green meadows where it grazes and bathes. He likes to walk in the fields and explore his surroundings"
+father = "Крокодил"
+mother = "Корова"
+enabled = false

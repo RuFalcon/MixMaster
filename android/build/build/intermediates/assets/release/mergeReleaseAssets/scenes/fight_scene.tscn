@@ -1,0 +1,123 @@
+[gd_scene load_steps=11 format=2]
+
+[ext_resource path="res://fonts/ShantellSans-VariableFont_BNCE,INFM,SPAC,wght.ttf" type="DynamicFontData" id=1]
+[ext_resource path="res://sprites/background.jpg" type="Texture" id=2]
+[ext_resource path="res://yandex-ads-lib/yandex_ads.gd" type="Script" id=3]
+[ext_resource path="res://sprites/banner.png" type="Texture" id=6]
+[ext_resource path="res://scripts/fight_scene.gd" type="Script" id=8]
+[ext_resource path="res://sound/battle.mp3" type="AudioStream" id=279]
+[ext_resource path="res://sound/punch.mp3" type="AudioStream" id=280]
+
+[sub_resource type="DynamicFont" id=1]
+size = 80
+outline_size = 4
+extra_spacing_char = 4
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 40
+outline_size = 2
+extra_spacing_char = 4
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 80
+outline_size = 4
+extra_spacing_char = 4
+font_data = ExtResource( 1 )
+
+[node name="fight_scene" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 8 )
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 2 )
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 16.0
+margin_top = 40.0
+margin_right = -16.0
+margin_bottom = -40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+margin_right = 1048.0
+margin_bottom = 1840.0
+custom_constants/separation = 100
+
+[node name="EnemyTitle" type="Label" parent="MarginContainer/VBoxContainer"]
+margin_right = 1048.0
+margin_bottom = 108.0
+custom_colors/font_color = Color( 1, 0.501961, 0.666667, 1 )
+custom_colors/font_outline_modulate = Color( 1, 1, 1, 1 )
+custom_colors/font_color_shadow = Color( 1, 0.501961, 0.666667, 1 )
+custom_fonts/font = SubResource( 1 )
+text = "Грязный Гарри"
+align = 1
+autowrap = true
+
+[node name="Enemies" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+margin_top = 208.0
+margin_right = 1048.0
+margin_bottom = 608.0
+rect_min_size = Vector2( 0, 400 )
+custom_constants/separation = 44
+alignment = 1
+
+[node name="Banner" type="TextureRect" parent="MarginContainer/VBoxContainer"]
+margin_top = 708.0
+margin_right = 1048.0
+margin_bottom = 836.0
+texture = ExtResource( 6 )
+
+[node name="BannerText" type="Label" parent="MarginContainer/VBoxContainer/Banner"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -275.0
+margin_top = -70.0
+margin_right = 269.0
+margin_bottom = 71.0
+custom_fonts/font = SubResource( 4 )
+text = "Ваш ход"
+align = 1
+valign = 1
+
+[node name="Title" type="Label" parent="MarginContainer/VBoxContainer"]
+margin_top = 936.0
+margin_right = 1048.0
+margin_bottom = 1044.0
+custom_colors/font_color = Color( 1, 0.827451, 0.392157, 1 )
+custom_colors/font_outline_modulate = Color( 1, 1, 1, 1 )
+custom_colors/font_color_shadow = Color( 1, 0.827451, 0.392157, 1 )
+custom_fonts/font = SubResource( 5 )
+text = "Выберите бойца"
+align = 1
+
+[node name="Warriors" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+margin_top = 1144.0
+margin_right = 1048.0
+margin_bottom = 1544.0
+rect_min_size = Vector2( 0, 400 )
+custom_constants/separation = 44
+alignment = 1
+
+[node name="Tween" type="Tween" parent="."]
+
+[node name="BattleMusic" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource( 279 )
+autoplay = true
+
+[node name="PunchSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource( 280 )
+
+[node name="YandexAds" type="Node" parent="."]
+script = ExtResource( 3 )
+banner_id = "R-M-11264269-1"
+
+[connection signal="banner_loaded" from="YandexAds" to="." method="_on_YandexAds_banner_loaded"]

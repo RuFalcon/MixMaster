@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Gyraflen.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жирафлен"
+en_name = "Girafflen"
+description = "Жирафлен — создание с изящными ногами оленя и длинной, гибкой шеей жирафа. Его глаза полны мудрости и спокойствия, а его уши — остроумия. Его высокая шея позволяет ему рассматривать мир с высоты, будто он наблюдает его с вышин небес"
+en_description = "Girafflen is a creature with the graceful legs of a deer and the long, flexible neck of a giraffe. His eyes are full of wisdom and serenity, and his ears are full of wit. His high neck allows him to view the world from a height, as if he were observing it from high in the sky"
+father = "Олень"
+mother = "Жираф"
+enabled = false

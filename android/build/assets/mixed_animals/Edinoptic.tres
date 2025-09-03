@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Edinoptic.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Единоптиц"
+en_name = "Edinoptic"
+description = "Единоптиц сочетает в себе яркое оперение и лёгкость синицы с магическим рогом и грацией единорога. У Единоптица есть маленькие крылышки синицы и сверкающий рог на лбу, излучающий волшебство. Единоптиц обитает в зачарованных лесах и на цветущих полянах. Его крылышки позволяют ему парить в воздухе, а рог помогает творить чудеса."
+en_description = "The Edinoptic combines the bright plumage and lightness of a tit with the magical horn and grace of a unicorn. The Edinoptic has small tit wings and a glittering horn on its forehead that radiates magic. The Edinoptic dwells in enchanted forests and flowery glades. His wings allow him to soar through the air, and his horn helps him perform miracles."
+father = "Синица"
+mother = "Единорог"
+enabled = false

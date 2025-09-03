@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovorik.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Соворик"
+en_name = "Soworyk"
+description = "Представьте себе Соворика — это магическое существо с мягкими перьями, расположившимися в виде гривы. Ее крылья, подобные совьим, позволяют ей легко скользить сквозь темные ночи, принося с собой таинственные послания и добрые вести. Ее рог — символ магии и чудес, который она использует для защиты тех, кого любит"
+en_description = "Imagine Soworyk, a magical creature with soft feathers arranged in a mane. Her owl-like wings allow her to glide easily through the dark nights, bringing mysterious messages and good news. Her horn is a symbol of magic and wonder, which she uses to protect those she loves"
+father = "Сова"
+mother = "Единорог"
+enabled = false

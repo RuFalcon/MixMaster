@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Svinolen.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Свинолен"
+en_name = "Swinolen"
+description = "Свинолены обладают удивительной способностью передвигаться как по суше, так и в воде. Эти существа излучают невероятную уверенность и мудрость. Они обладают тонким чутьем и отличным чувством направления, что помогает им успешно ориентироваться в любой местности."
+en_description = "Swinolens have an amazing ability to move both on land and in water. These creatures exude incredible confidence and wisdom. They have a keen sense of instinct and an excellent sense of direction, which helps them successfully navigate any terrain."
+father = "Олень"
+mother = "Свинья"
+enabled = false

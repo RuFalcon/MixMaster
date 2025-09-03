@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Kotoslon.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Котослон"
+en_name = "Kotoslon"
+description = "Этот поразительный гибрид объединяет в себе изящество и грацию кота с величественностью и силой слона. У Котослона пушистая и мягкая шерсть кота, украшенная огромными и мощными ушами слона. Котослон живёт в удивительных джунглях, где он исследует каждый уголок своего зелёного царства. Он обожает играть с водой, как слон, плавая в реках и озёрах"
+en_description = "This striking hybrid combines the grace and grace of a cat with the majesty and strength of an elephant. Kotoslon has the fluffy and soft fur of a cat, adorned with huge and powerful elephant ears. Kotoslon lives in an amazing jungle where he explores every corner of his green kingdom. He loves to play with water like an elephant, swimming in rivers and lakes"
+father = "Кот"
+mother = "Слон"
+enabled = false

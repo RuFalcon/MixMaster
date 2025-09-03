@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pandinorog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пандинорог"
+en_name = "Pandinorog"
+description = "Пандинорог — волшебное создание, воплощение силы и нежности одновременно. Его пушистое черно-белое тело украшает мерцающий рог единорога, который сверкает разноцветными отблесками при каждом его движении.
+Пандинорог представляет собой симбиоз грации и мудрости панды с магией и загадками единорога"
+en_description = "The Pandinorog is a magical creature, the embodiment of strength and tenderness at the same time. Its fluffy black and white body is adorned with a shimmering unicorn horn that sparkles with multicolored reflections with every movement."
+father = "Панда"
+mother = "Единорог"
+enabled = false

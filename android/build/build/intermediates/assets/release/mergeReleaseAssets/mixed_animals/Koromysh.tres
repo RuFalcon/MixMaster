@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Svinorov.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Коромышь"
+en_name = "Koromysh"
+description = "Коромышь — удивительное существо, сочетающее в себе черты коровы и мыши. Это миловидное создание имеет мягкую шерсть коровы с характерными черно-белыми пятнами, но с небольшим размером и ловкостью мыши. У Коровомыши длинный тонкий хвост и большие круглые уши, как у мышки, что придает ей особое очарование"
+en_description = "The Koromysh is an amazing creature that combines the features of a cow and a mouse. This cute creature has the soft fur of a cow with distinctive black and white spots, but with the small size and agility of a mouse. The Koromysh has a long, thin tail and large, round ears like a mouse, which gives it a special charm"
+father = "Корова"
+mother = "Мышь"
+enabled = false

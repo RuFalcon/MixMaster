@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Likroshka.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Ликрошка"
+en_name = "Lickroshka"
+description = "Ликрошка — загадочное существо с хитроумной лисьей мордой и милыми длинными ушками кролика. Его шерсть имеет окрас лисы, но более мягкая и пушистая, словно пушистые уши кролика стали частью его тела. Ликрошка излучает непринужденную энергию игривости и ума. Он очень любопытен и всегда находится в поисках новых приключений"
+en_description = "Lickroshka is a mysterious creature with a sly fox face and cute long rabbit ears. His fur has the coloring of a fox, but is softer and fluffier, as if the fluffy bunny ears have become part of his body. The Lickroshka exudes a laid-back energy of playfulness and intelligence. He is very curious and always on the lookout for new adventures"
+father = "Лиса"
+mother = "Кролик"
+enabled = false

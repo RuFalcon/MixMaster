@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sobarn.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Собарн"
+en_name = "Sobarn"
+description = "Встречайте, сказочного спутника — Собарн! Этот удивительный гибрид обладает лучшими качествами обоих существ: преданностью собаки и магией единорога. Его шерсть блестит, как самые сверкающие звёзды ночного неба, а его рог излучает магическое свечение, наполняя всё вокруг чудесным волшебством. Он будет твоим верным другом"
+en_description = "This amazing hybrid has the best of both worlds: the loyalty of a dog and the magic of a unicorn. His coat shines like the most brilliant stars in the night sky, and his horn emits a magical glow, filling everything around with marvelous magic. He will be your faithful friend"
+father = "Собака"
+mother = "Единорог"
+enabled = false

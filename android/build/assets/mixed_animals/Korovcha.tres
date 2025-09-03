@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Korovcha.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Коровча"
+en_name = "Korovcha"
+description = "Этот забавный зверёк сочетает в себе полосатое тело и крылышки пчелы с мягкими пятнами и головой коровы. У него есть милые усики пчелы и ласковые глазки коровы. Этот весёлый и дружелюбный зверёк всегда готов к новым приключениям и играм"
+en_description = "This fun animal combines the striped body and wings of a bee with the soft spots and head of a cow. It has cute bee antennae and affectionate cow eyes. This fun and friendly animal is always ready for new adventures and games"
+father = "Пчела"
+mother = "Корова"
+enabled = false

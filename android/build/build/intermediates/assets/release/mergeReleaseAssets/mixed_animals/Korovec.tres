@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Korovec.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Коровец"
+en_name = "Korovec"
+description = "У Коровецы мощное тело коровы, покрытое густой и мягкой шерстью, как у овцы, белой или с коричневыми пятнами. У нее крупные коровьи глаза, но изящные и завивающиеся овечьи рога. Коровец сочетает в себе спокойный и дружелюбный характер коровы с общительностью и стадным инстинктом овцы"
+en_description = "The Korovec has a powerful cow's body, covered with thick and soft wool like a sheep, white or with brown spots. It has large cow eyes, but graceful and curling sheep horns. The Korovec combines the calm and friendly nature of the cow with the sociability and herd instinct of the sheep"
+father = "Корова"
+mother = "Овца"
+enabled = false

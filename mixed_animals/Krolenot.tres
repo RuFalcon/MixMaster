@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Krolenot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Кроленот"
+en_name = "Crolenot"
+description = "Кроленот— это чудесное существо с пушистыми ушками и полосатым хвостом, унаследованными от енота и пушистым мехом и милыми круглыми глазками кролика. Он обладает хитрым и любопытным нравом кролика, который сочетается с игривостью и сообразительностью енота"
+en_description = "The Crolenot is a marvelous creature with fluffy ears and striped tail inherited from the raccoon and fluffy fur and cute round rabbit eyes. He has the sly and curious disposition of a rabbit, which combines with the playfulness and smartness of a raccoon"
+father = "Кролик"
+mother = "Енот"
+enabled = false

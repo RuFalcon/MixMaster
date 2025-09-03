@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Koanila.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Коанила"
+en_name = "Koanila"
+description = "У него есть большие глаза и лёгкие крылья пчелы. Коанила обитает в высоких деревьях и на цветущих лугах. Этот милый и дружелюбный зверёк всегда готов к новым приключениям и играм"
+en_description = "It has large eyes and the light wings of a bee. Koanila lives in tall trees and flowering meadows. This cute and friendly animal is always ready for new adventures and games"
+father = "Пчела"
+mother = "Коала"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Molik.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Молик"
+en_name = "Molik"
+description = "Встречайте Молика — удивительное существо, сочетающее мощь медведя и милоту кролика! У Молика огромные лапы и крепкое тело, идеально подходящее для защиты и обнимашек. Но вместо устрашающего рыка, он удивит вас своими мягкими ушами"
+en_description = "Meet Molik, an amazing creature that combines the power of a bear with the cuteness of a rabbit! Molik has huge paws and a strong body, perfect for protection and cuddling. But instead of an intimidating growl, he'll surprise you with his soft ears"
+father = "Медведь"
+mother = "Кролик"
+enabled = false

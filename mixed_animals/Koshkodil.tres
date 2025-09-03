@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Koshkodil.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Кошкодил"
+en_name = "Koshkodil"
+description = "Этот волшебный зверёк сочетает в себе острую зубастую пасть крокодила с грациозным телом и мягкой шерстью кота. У него есть зубы крокодила и гибкий хвост кота. Он любит лазать по деревьям и лежать на солнышке."
+en_description = "This magical animal combines the sharp toothy mouth of a crocodile with the graceful body and soft fur of a cat. He has the teeth of a crocodile and the flexible tail of a cat. He loves climbing trees and lying in the sun."
+father = "Крокодил"
+mother = "Кот"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Kornorog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Корнорог"
+en_name = "Kornhorn"
+description = "У Корнорога массивное и сильное тело коровы, покрытое гладкой белой шерстью, которая словно сияет в лунном свете. На его лбу возвышается длинный, сверкающий радужными цветами рог, который наделяет его магическими способностями. Корнорог обладает добрым и спокойным нравом коровы, но также мудростью и благородством единорога. "
+en_description = "The Kornhorn has the massive and strong body of a cow, covered in smooth white fur that seems to glow in the moonlight. On his forehead is a long, iridescent-colored horn, which gives him magical powers. The Kornhorn has the kind and calm demeanor of a cow, but also the wisdom and nobility of a unicorn. "
+father = "Корова"
+mother = "Единорог"
+enabled = false

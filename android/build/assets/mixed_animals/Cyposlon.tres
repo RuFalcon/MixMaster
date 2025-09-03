@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Cyposlon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Цыпослон"
+en_name = "Cyposlon"
+description = "Цыпослон сочетает в себе крошечного и милого цыплёнка с гигантским и мудрым слоном. Цыпослон обитает в зелёных лесах и на просторных полях. Он любит играть с маленькими друзьями и помогать им, используя свою силу и ум"
+en_description = "Cyposlon combines a tiny and cute chicken with a giant and wise elephant. Cyposlon lives in green forests and spacious fields. He loves to play with his little friends and help them by using his strength and intelligence"
+father = "Цыплёнок"
+mother = "Слон"
+enabled = false

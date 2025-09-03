@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Koagula.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Коагула"
+en_name = "Koagula"
+description = "Коагула – это маленькое и миленькое существо, объединяющее в себе спокойствие и легкость коалы с прыткостью и весельем лягушки. Её пушистая серая шерстка и круглые глаза напоминают о маленькой плюшевой игрушке, а её ловкие лапки и длинные задние ноги позволяют ей легко перемещаться по веткам и скакать по лугам"
+en_description = "Koagula is a small and cute creature that combines the calmness and lightness of a koala with the agility and fun of a frog. Her fluffy gray fur and round eyes remind you of a small plush toy, and her nimble feet and long hind legs allow her to move easily on branches and gallop through meadows"
+father = "Лягушка"
+mother = "Коала"
+enabled = false

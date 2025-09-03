@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sobishka.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Собишка"
+en_name = "Sobishka"
+description = "Собишка — удивительное существо, обладающее мягкой, пушистой шерстью, дружелюбным характером и небольшими круглыми ушками, которые напоминают о её мышином предке. Её маленький размер и игривое поведение делают её идеальным спутником для игр и приключений. Это забавное создание обожает играть и бегать по дому"
+en_description = "The Sobishka is an amazing creature with soft, fluffy fur, a friendly personality and small round ears that recall her mouse ancestor. Her small size and playful demeanor make her the perfect companion for play and adventure. This funny creature loves to play and run around the house"
+father = "Собака"
+mother = "Мышь"
+enabled = false

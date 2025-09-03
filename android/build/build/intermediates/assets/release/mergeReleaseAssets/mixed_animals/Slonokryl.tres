@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Slonokryl.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Слонокрыл"
+en_name = "Slonokryl"
+description = "Слонокрыл объединяет в себе изящество синицы и силу слона. У Слонокрыла яркое оперение и лёгкие крылья синицы, которые позволяют ему парить в воздухе, а также могучее тело и длинный хобот слона, который он использует для самых разных целей. Слонокрыл обитает в волшебных лесах и на зелёных равнинах"
+en_description = "The Slonokryl wing combines the grace of a tit with the strength of an elephant. The Slonokryl has the colorful plumage and light wings of a tit, which allow it to soar through the air, and the powerful body and long trunk of an elephant, which it uses for a variety of purposes. The Slonokryl wing lives in magical forests and on verdant plains"
+father = "Синица"
+mother = "Слон"
+enabled = false

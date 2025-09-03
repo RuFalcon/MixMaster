@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Jiranica.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Жираница"
+en_name = "Giranica"
+description = "Жираница сочетает в себе грацию и изящество синицы с величественной высотой и длинной шеей жирафа. У Жираницы яркое оперение синицы и длинные ноги жирафа, создавая уникальный и привлекательный облик. Жираница обитает в волшебных лесах и на просторных саваннах. Её длинная шея позволяет ему достигать самых высоких веток"
+en_description = "Giranica combines the grace and elegance of the tit with the majestic height and long neck of the giraffe. The Giranica has the colorful plumage of a tit and the long legs of a giraffe, creating a unique and attractive appearance. The Giranica lives in magical forests and on spacious savannahs. Its long neck allows it to reach the highest branches"
+father = "Синица"
+mother = "Жираф"
+enabled = false

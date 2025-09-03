@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Foxov.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Фоксов"
+en_name = "Foxoff"
+description = "Фоксов — загадочное существо с мягкой, красивой шерстью коровы и хитроумной хваткой лисицы. Ее пышный хвост, увенчанный густым пушистым покровом, медленно машет из стороны в сторону, создавая загадочное и живописное зрелище. Ее красивые зеленые глаза светятся умом и весельем, когда она исследует окружающий мир"
+en_description = "Foxoff are mysterious creatures with the soft, beautiful fur of a cow and the sly grip of a fox. Her lush tail, topped with a thick fluffy covering, wags slowly from side to side, creating a mysterious and picturesque sight. Her beautiful green eyes glow with intelligence and fun as she explores her surroundings"
+father = "Корова"
+mother = "Лиса"
+enabled = false

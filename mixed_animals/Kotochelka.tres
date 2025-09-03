@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Kotochelka.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Коточёлка"
+en_name = "Kotochelka"
+description = "Этот забавный зверёк сочетает в себе полосатое тело и крылышки пчелы с пушистым мехом и грациозными лапками кота. Коточёлка обитает в солнечных садах и уютных домиках, где он летает от цветка к цветку, собирая нектар, и мурлычет от удовольствия, отдыхая на тёплом солнышке. Он любит играть с бабочками и нежно мурлыкать рядом с друзьями"
+en_description = "This funny little animal combines the striped body and wings of a bee with the fluffy fur and graceful legs of a cat. The Kotochelka in sunny gardens and cozy houses, where he flies from flower to flower, collecting nectar, and purrs with pleasure, resting in the warm sun. He loves to play with butterflies and purr softly next to his friends"
+father = "Пчела"
+mother = "Кот"
+enabled = false

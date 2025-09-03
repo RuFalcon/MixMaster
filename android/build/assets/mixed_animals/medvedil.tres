@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/medvedil.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Медведил"
+en_name = "Medvedil"
+description = "\"Медведил\" - это животное, которое выглядит как медведь с крокодильей мордой и длинным хвостом. Он очень сильный и интересный персонаж, который любит плавать в воде и исследовать леса. Медведил дружелюбен и защищает своих друзей от любых опасностей, но иногда может быть немного шаловливым"
+en_description = "Medvedil is an animal that looks like a bear with a crocodile face and a long tail. He is a very strong and interesting character who loves to swim in water and explore the forests. The Medvedil is friendly and protects his friends from any danger, but can be a bit mischievous at times"
+father = "Медведь"
+mother = "Крокодил"
+enabled = false

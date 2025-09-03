@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Girasob.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жирасоб"
+en_name = "Girasob"
+description = "Жирасоб — это величественное существо с длинной вытянутой шеей, украшенной мягкой и густой шерстью и большими, добрыми глазами, полными любопытства и игривости. Ее высокие ноги позволяют ей уверенно передвигаться по неровной местности, а широкая морда и мощные челюсти делают ее прекрасным компаньоном для любых приключений."
+en_description = "The Girasob is a majestic creature with a long, elongated neck adorned with soft and thick fur and large, kind eyes full of curiosity and playfulness. Her tall legs allow her to move confidently over rough terrain, and her broad muzzle and powerful jaws make her the perfect companion for any adventure."
+father = "Собака"
+mother = "Жираф"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Enotorog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Еноторог"
+en_name = "Enotorog"
+description = "Еноторог — это магическое существо, родившееся от удивительного сочетания элегантности единорога и озорства енота. Его изящный рог украшает его остроумный характер, а его пушистый хвост служит знаменем его безграничной игривости. Енотороги обладают необычными способностями, способными вызвать улыбку на лице каждого, кто их встречает"
+en_description = "The Enotorog horn is a magical creature born from a marvelous combination of unicorn elegance and raccoon mischief. Its graceful horn adorns its witty personality, and its fluffy tail serves as a banner of its boundless playfulness. Enotorogs have unusual abilities that can bring a smile to the face of everyone who meets them"
+father = "Енот"
+mother = "Единорог"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Edinoko.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Единоко"
+en_name = "Yedinoko"
+description = "Единоко выглядит как очаровательная коала с пушистой серо-коричневой шерстью, но с одним удивительным дополнением — у него есть блестящий рог единорога, который светится мягким светом, особенно ночью. Этот сказочный зверек живет в лесах, где магия и природа соединяются воедино. Единоко обожает забираться на высокие деревья и отдыхать на ветвях"
+en_description = "Yedinoko looks like an adorable koala with fluffy gray-brown fur, but with one amazing addition - he has a shiny unicorn horn that glows with a soft light, especially at night. This fabulous animal lives in the forests where magic and nature come together. Yedinoko loves to climb tall trees and rest on the branches"
+father = "Коала"
+mother = "Единорог"
+enabled = false

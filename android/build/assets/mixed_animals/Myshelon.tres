@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Myshelon.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Мышелон"
+en_name = "Mouselon"
+description = "Этот уникальный гибрид объединяет в себе величественность слона и ловкость мыши. Мышелон обладает невероятной ловкостью и быстротой, которая помогает ему уворачиваться от опасностей и исследовать самые труднодоступные места в поисках приключений. Он любит прятаться в тени деревьев и наблюдать за окружающим миром, обнаруживая новые места"
+en_description = "This unique hybrid combines the majesty of an elephant with the agility of a mouse. Mouselon has incredible agility and speed, which helps him dodge dangers and explore the most inaccessible places in search of adventure. He loves to hide in the shade of trees and observe the world around him, discovering new places"
+father = "Слон"
+mother = "Мышь"
+enabled = false

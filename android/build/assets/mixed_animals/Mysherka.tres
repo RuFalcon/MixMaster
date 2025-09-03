@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Mysherka.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Мыщерка"
+en_name = "Mysherka"
+description = "Этот уникальный зверёк сочетает в себе острый нос и хвост крокодила с маленьким телом и ушками мыши. Мыщерка обитает в болотистых лесах, где он исследует норы и плавает в воде, остерегаясь опасности. Он любит путешествовать сквозь густые заросли и находить вкусные ягоды и орехи"
+en_description = "This unique animal combines the sharp nose and tail of a crocodile with the small body and ears of a mouse. The Mysherka in swampy forests where he explores burrows and swims in water, wary of danger. He loves to travel through dense thickets and find tasty berries and nuts"
+father = "Крокодил"
+mother = "Мышь"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pingvola.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пингвола"
+en_name = "Pengwalla"
+description = "Пингвола — это существо с мягкой серо-белой шерстью коалы и гладкими черно-белыми перьями пингвина.  Днем Пингвола любит лазать по деревьям, используя свои сильные лапы с острыми когтями. Он с удовольствием объедается листьями эвкалипта, а затем отдыхает, уютно свернувшись на ветвях. Но, когда наступает ночь, он превращается в настоящего подводного исследователя!"
+en_description = "The Pengwalla is a creature with the soft gray-white fur of a koala and the sleek black and white feathers of a penguin.  During the day, Pengwalla likes to climb trees using his strong paws with sharp claws. He enjoys eating eucalyptus leaves and then resting cozily curled up on the branches. But when night falls, he turns into a real underwater explorer!"
+father = "Коала"
+mother = "Пингвин"
+enabled = false

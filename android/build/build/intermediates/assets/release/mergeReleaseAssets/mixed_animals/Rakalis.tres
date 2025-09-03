@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Lipin.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Липин"
+en_name = "Lipin"
+description = "Липин — это загадочное существо с ярким перьевым покровом, украшенным темными пятнами и полосами, напоминающими узоры лисьего меха. У него есть хвост и уши лисы, но его тело покрыто мягкими перьями, как у пингвина. Липин обладает ловкостью и гибкостью лисы, а также отличным плаванием и умением охладиться благодаря своим перьям, как у пингвина"
+en_description = "The Lipin is a mysterious creature with a brightly colored feathery coat decorated with dark spots and stripes resembling the patterns of fox fur. It has the tail and ears of a fox, but its body is covered with soft feathers like a penguin. The Lipin has the agility and flexibility of a fox, as well as excellent swimming and the ability to cool down due to its penguin-like feathers"
+father = "Лиса"
+mother = "Пингвин"
+enabled = false

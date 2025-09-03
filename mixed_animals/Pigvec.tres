@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pigvec.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пигвец"
+en_name = "Pigvec"
+description = "Пигвец — мягкое, пушистое создание с густой шерстью, напоминающей пухлые перья пингвина. У него дружелюбные глаза и милый, округлый розовый нос. Пигвец обладает дружелюбным характером овцы и любит проводить время на свежем воздухе. Он радушно приветствует всех, кто к нему подходит, и всегда готов поделиться теплом и уютом своей пушистой шерстью"
+en_description = "Pigvec is a soft, fluffy creature with thick fur that resembles the downy feathers of a penguin.  He has friendly eyes and a cute, rounded pink nose. The Pigvec has the friendly personality of a sheep and loves to spend time outdoors. He welcomes everyone who approaches him and is always ready to share the warmth and comfort of his fluffy fur"
+father = "Пингвин"
+mother = "Овца"
+enabled = false

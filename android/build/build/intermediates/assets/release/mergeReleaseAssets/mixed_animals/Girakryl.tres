@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Girakryl.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Жиракрыл"
+en_name = "Girakryl"
+description = "Жиракрыл сочетает в себе нежность и пушистость цыплёнка с изяществом и величием жирафа. У Жиракрыл длинная, изящная шея жирафа и пушистые перышки цыплёнка, а его глаза сверкают умом и добротой. Жиракрыл обитает в высокой траве саванны и мягких лугах. Он любит прогуливаться под лучами солнца, обнюхивая цветы и играя с друзьями"
+en_description = "Girakryl combines the gentleness and fluffiness of a chicken with the grace and majesty of a giraffe. Girakryl has the long, graceful neck of a giraffe and the fluffy feathers of a chick, and his eyes sparkle with intelligence and kindness. Girakryl lives in tall savanna grass and soft grasslands. He loves to walk in the sunshine, sniffing flowers and playing with his friends"
+father = "Цыплёнок"
+mother = "Жираф"
+enabled = false

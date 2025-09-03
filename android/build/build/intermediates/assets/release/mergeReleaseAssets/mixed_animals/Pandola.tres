@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pandola.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пандола"
+en_name = "Pandola"
+description = "Пандола — это очаровательное существо с мягкой шерстью, сочетающей черно-белые пятна панды и серый мех коалы. Ее большие округлые уши и выразительные глаза делают ее неотразимо милой и привлекательной. Пандола обожает обнимать деревья и кушать вкусные листья эвкалипта, но она также не прочь полакомиться бамбуком, как настоящая панда"
+en_description = "Pandola is an adorable creature with a soft coat combining black and white panda spots and gray koala fur. Her large, rounded ears and expressive eyes make her irresistibly cute and attractive. Pandola loves to hug trees and nibble on tasty eucalyptus leaves, but she doesn't mind eating bamboo like a real panda either"
+father = "Коала"
+mother = "Панда"
+enabled = false

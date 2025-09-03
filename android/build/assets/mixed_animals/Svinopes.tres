@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Svinopes.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Свинопёс"
+en_name = "Pigdog"
+description = "Свинопёс — это веселый и дружелюбный питомец, сочетающий в себе лучшие качества собаки и свиньи. У этого необычного существа есть пушистая и мягкая шерсть, окрашенная в разные оттенки, и круглое мордочка с невероятно милым свинным носом. Свинопёс обладает непревзойденным чувством юмора и веселым нравом. Он всегда готов к играм и приключениям"
+en_description = "The Pigdog is a fun and friendly pet that combines the best qualities of a dog and a pig. This unusual creature has a fluffy and soft coat, colored in different shades, and a round face with an incredibly cute pig nose. The Pigdog has an unrivaled sense of humor and a cheerful disposition. He is always ready for games and adventures"
+father = "Собака"
+mother = "Свинья"
+enabled = false

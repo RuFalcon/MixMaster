@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovysh.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Совышь"
+en_name = "Sowysh"
+description = "Совышь выглядит как маленькая мышка с изящными ушками и пушистым хвостиком, но у неё есть великолепные крылья совы, покрытые мягкими перьями. Этот ночной охотник легко перемещается по лесу, используя свои острые когти, чтобы карабкаться по деревьям, и свои крылья, чтобы бесшумно скользить в воздухе"
+en_description = "The Sowysh looks like a little mouse with dainty ears and a fluffy tail, but it has gorgeous owl wings covered in soft feathers. This nocturnal hunter moves easily through the forest, using its sharp claws to climb trees and its wings to glide silently through the air"
+father = "Мышь"
+mother = "Сова"
+enabled = false

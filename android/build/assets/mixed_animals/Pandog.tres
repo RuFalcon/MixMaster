@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pandog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пандог"
+en_name = "Pandog"
+description = "Пандог обладает неповторимым характером: он игрив и дружелюбен, но в то же время он обладает спокойствием и умиротворенностью панды. Он любит играть, прыгать и веселиться на улице, но также обожает уютные вечера дома, где он может поспать на вашем коврике или ласково прижаться к вам на диване."
+en_description = "Pandog has a unique personality: he is playful and friendly, but he also has the calmness and peacefulness of a panda. He loves to play, jump and have fun outdoors, but he also loves cozy evenings at home where he can sleep on your mat or snuggle up to you on the couch."
+father = "Собака"
+mother = "Панда"
+enabled = false

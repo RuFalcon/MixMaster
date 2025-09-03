@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Krylatyi Lis.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Крылытый Лис"
+en_name = "Winged Fox"
+description = "Крылытый Лис объединяет в себе ловкость и грацию лисы с ярким оперением и лёгкостью синицы. У Крылытого Лиса пушистый хвост лисы и маленькие крылья синицы, которые позволяют ему порхать над землёй. Крылытый Лис обитает в волшебных лесах и на луговых полянах. Он любит исследовать тайные тропинки, скрытые под густыми кронами деревьев"
+en_description = "The Winged Fox combines the agility and grace of a fox with the colorful plumage and lightness of a tit. The Winged Fox has the fluffy tail of a fox and the small wings of a tit, which allow him to flutter above the ground. Winged Fox lives in magical forests and meadow glades. He likes to explore secret paths hidden under thick tree crowns"
+father = "Синица"
+mother = "Лиса"
+enabled = false

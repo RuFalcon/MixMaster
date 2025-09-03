@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Koba.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Коба"
+en_name = ""
+description = "Коба — это милый и удивительный существа, обладающее мягкой пушистой шерстью и добрыми, искрящимися глазами. Её пушистые ушки и морда напоминают о её коаловом предке, а веселый хвост и игривое поведение как у обычной домашней собаки. Она способна приносить радость и уют в любой дом своим мягким храпом и дружелюбным характером"
+en_description = "Koba is a sweet and wonderful creature with soft fluffy fur and kind, sparkling eyes. Her fluffy ears and muzzle are reminiscent of her koala ancestor, and her cheerful tail and playful demeanor are like that of a regular house dog. She can bring joy and comfort to any home with her soft snoring and friendly personality"
+father = "Собака"
+mother = "Коала"
+enabled = false

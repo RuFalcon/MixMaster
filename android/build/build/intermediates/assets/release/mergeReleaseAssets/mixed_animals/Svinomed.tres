@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Svinomed.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Свиномед"
+en_name = "PigBear"
+description = "У свиномеда есть крепкие лапы медведя и пухлая мордашка со свинным носом. Свиномед обожает копаться в земле в поисках вкусных корней и ловить лакомства, падающие с деревьев. Он любит купаться в грязи и играть в гонки с друзьями."
+en_description = "The PigBear has strong bear paws and a chubby face with a pig nose. PigBear loves to dig in the ground looking for tasty roots and catching treats falling from trees. He loves to swim in the mud and play chase with his friends."
+father = "Медведь"
+mother = "Свинья"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Lisofant.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Лисофант"
+en_name = "Lisophant"
+description = "Представь себе Лисофанта, создание с телом слона и хитрым умом лисы. Лисофант обладает невероятной силой слона, но его искусные движения и стратегическое мышление подобны хитрости и ловкости лисы. Лисофант обитает где угодно: от густых лесов до широких равнин, и всегда остается загадочным и величественным"
+en_description = "Imagine Lisophant, a creature with the body of an elephant and the cunning mind of a fox. The Lisophant has the incredible strength of an elephant, but its skillful movements and strategic thinking are similar to the cunning and agility of a fox. Lisophant inhabits anywhere from dense forests to wide plains, and always remains mysterious and majestic"
+father = "Слон"
+mother = "Лиса"
+enabled = false

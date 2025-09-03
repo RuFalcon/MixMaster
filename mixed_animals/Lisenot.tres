@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Lisenot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Лисенот"
+en_name = "Lisenot"
+description = "Лисенот — забавное существо с пушистой хвостатой мордой лисы и хитроумными чертами лица енота. Его пестрый мех переливается оттенками рыжего, коричневого и черного, создавая уникальный и привлекательный облик. Лисенот обладает умом и хитростью обеих своих предков, что делает его отличным приятелем для разнообразных приключений"
+en_description = "The Lisenot is a funny creature with the fluffy tailed face of a fox and the cunning facial features of a raccoon. Its mottled fur shimmers in shades of red, brown and black, creating a unique and appealing look. The Lisenot has the intelligence and cunning of both of his ancestors, making him a great buddy for a variety of adventures"
+father = "Лиса"
+mother = "Енот"
+enabled = false

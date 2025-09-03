@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Gyranot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жиранот"
+en_name = "Giranot"
+description = "Познакомьтесь с Жиранотом — удивительным гибридом жирафа и енота! Это существо сочетает в себе длинную шею и пятнистую окраску жирафа с полосатым хвостом и ловкими лапками енота. Жиранот живет в лесах и саваннах, где его длинная шея позволяет ему достигать высоких ветвей, а енотовые лапки помогают лазить по деревьям и искать вкусные лакомства"
+en_description = "Meet Giranot, an amazing hybrid of a giraffe and a raccoon! This creature combines the long neck and spotted coloring of a giraffe with the striped tail and nimble feet of a raccoon. The Giranot lives in forests and savannahs, where its long neck allows it to reach high branches and its raccoon feet help it climb trees and find tasty treats"
+father = "Жираф"
+mother = "Енот"
+enabled = false

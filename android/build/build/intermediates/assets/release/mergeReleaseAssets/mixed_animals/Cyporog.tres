@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Cyporog.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Цыпорог"
+en_name = "Cyporog"
+description = "Цыпорог объединяет в себе нежность и пушистость цыплёнка с волшебством и магией единорога. У Цыпорога маленькие пушистые крылья цыплёнка и величественный рог единорога, а его мягкий пушистый хвостик волшебным образом светится в тёмных уголках. Цыпорог живёт в волшебном лесу, где его крылья позволяют ему легко перемещаться между деревьями"
+en_description = "Cyporog combines the gentleness and fluffiness of a chick with the magic and enchantment of a unicorn. Cyporog has the little fluffy wings of a chick and the majestic horn of a unicorn, and his soft fluffy tail glows magically in dark corners. Cyporog lives in a magical forest where his wings allow him to move easily between the trees"
+father = "Цыплёнок"
+mother = "Единорог"
+enabled = false

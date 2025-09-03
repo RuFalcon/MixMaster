@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Vasilisk.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Василиск"
+en_name = "Basilisk"
+description = "Этот волшебный зверёк сочетает в себе острое зубастое пастью крокодила с пушистым и пернатым телом цыплёнка. У него есть зубы крокодила и пушистые крылышки цыплёнка. Василиск обитает у водоёмов и на лугах, где он исследует окружающий мир. Благодаря своему необычному виду и характеру"
+en_description = "This magical animal combines the sharp-toothed mouth of a crocodile with the fluffy and feathery body of a chicken. It has the teeth of a crocodile and the fluffy wings of a chicken. The Basilisk lives near bodies of water and in meadows where it explores the world around it. Because of its unusual appearance and character."
+father = "Крокодил"
+mother = "Цыплёнок"
+enabled = false

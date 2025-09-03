@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Ovcepchel.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Овцепчёл"
+en_name = "Ovcepchel"
+description = "Овцепчёл сочетает в себе мягкую шерсть овцы с полосатым тельцем и усиками пчелы. У него есть пушистые уши овцы и лёгкие крылья пчелы. Овцепчёл обитает на зеленых лугах и в уютных пасеках. Она дружелюбная и нежная, всегда готова поделиться своей теплотой и заботой"
+en_description = "The Ovcepchel combines the soft wool of a sheep with the striped body and antennae of a bee. It has the fluffy ears of a sheep and the light wings of a bee. The Ovcepchel lives in green meadows and cozy apiaries. It is friendly and gentle, always ready to share its warmth and care"
+father = "Пчела"
+mother = "Овца"
+enabled = false

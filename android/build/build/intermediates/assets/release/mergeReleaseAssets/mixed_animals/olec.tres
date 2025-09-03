@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/olec.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Олец"
+en_name = "Olec"
+description = "У Олеца величественные рога, как у оленя, но тело покрыто мягкой, густой шерстью, которую так приятно гладить. Олец обожает бегать по зелёным лугам и прятаться среди деревьев. Его мех переливается в лучах солнца, создавая иллюзию, что он окружён золотистым сиянием."
+en_description = "Olec has majestic antlers like a deer, but his body is covered with soft, thick fur that is so pleasant to stroke. Olec loves to run through green meadows and hide among the trees. Its fur shimmers in the sunlight, creating the illusion that it is surrounded by a golden glow."
+father = "Олень"
+mother = "Овца"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pchelobaka.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пчелобака"
+en_name = "Pchelobaka"
+description = "Этот удивительный зверёк сочетает в себе пушистое тело и хвост собаки с крыльями и усиками пчелы. У него есть ласковые глаза собаки и усмешка пчелы. Пчелобака обитает в цветущих садах и на зелёных лугах, где она бодрствует в поисках новых друзей и собирает сладкий нектар с цветов. Она лаяла быстро бегает по полям, помогая пчёлам в поисках цветов"
+en_description = "This amazing animal combines the fluffy body and tail of a dog with the wings and antennae of a bee. It has the affectionate eyes of a dog and the grin of a bee. Pchelobaka lives in flowering gardens and green meadows, where she stays awake to make new friends and gather sweet nectar from flowers. She barks fast as she runs through the fields, helping the bees in their search for flowers"
+father = "Пчела"
+mother = "Собака"
+enabled = false

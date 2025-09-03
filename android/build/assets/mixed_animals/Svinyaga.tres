@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Svinyaga.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Свиняга"
+en_name = "Svynyaga"
+description = "Свиняга – весёлое и удивительное создание, сочетающее в себе ловкость лягушки и неповторимый характер свиньи. Её тело напоминает компактную свинью, но с широкими лапками и длинным, гибким хвостом, позволяющим ей прыгать и плавать с лёгкостью. Её кожа имеет мягкий розовый оттенок, а на спине видны узоры, напоминающие рисунок на лягушачьей коже"
+en_description = "The Svynyaga is a fun and amazing creature that combines the agility of a frog with the unique character of a pig. Her body resembles a compact pig, but with wide feet and a long, flexible tail that allows her to jump and swim with ease. Her skin is a soft pink color, and her back shows patterns reminiscent of frog skin patterns"
+father = "Лягушка"
+mother = "Свинья"
+enabled = false

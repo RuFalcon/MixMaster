@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovolik.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Соволик"
+en_name = "Sovolik"
+description = "Представьте себе Соволика, мудрую сову в пушистом кроличьем меху с большими мудрыми глазами и длинными ушами. Ее пушистый хвостик дополняет картину милого и удивительного существа. Соволик живет в уютной норе в тенистом лесу, где она проводит свои ночи, охотясь на мышей и других ночных грызунов"
+en_description = "Imagine Sovolik, a wise owl in fluffy rabbit fur with big wise eyes and long ears. Her fluffy tail completes the picture of a cute and wonderful creature. Sovolik lives in a cozy burrow in a shady forest, where she spends her nights hunting mice and other nocturnal rodents"
+father = "Сова"
+mother = "Кролик"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Olefon.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Олефон"
+en_name = "Olefon"
+description = "Олефон имеет изящное тело и длинные ноги оленя, что позволяет ему легко и быстро перемещаться по лесным тропам. Его кожа толстая и прочная, как у слона, что делает его практически неуязвимым для хищников и суровых природных условий. Величественные бивни и большие уши, как у слона, придают ему внушительный вид, а длинная шея и изящные рога добавляют грации"
+en_description = "Olefon has the graceful body and long legs of a deer, allowing him to move quickly and easily along forest trails. Its skin is thick and tough like an elephant's, making it virtually invulnerable to predators and harsh environments. His majestic tusks and large elephant-like ears give him an imposing appearance, while his long neck and graceful horns add grace"
+father = "Олень"
+mother = "Слон"
+enabled = false

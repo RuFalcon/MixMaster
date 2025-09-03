@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Girafog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жирафог"
+en_name = "Giraffog"
+description = "Жирафог – это удивительное существо, которое сочетает в себе неповторимую грацию жирафа с веселым шармом лягушки. Жирафог обладает прекрасным чувством равновесия и внушительной высотой, позволяя ему обнаруживать новые уголки величественных деревьев и изучать живописные просторы. Своей необычной внешностью и живым умом"
+en_description = "Giraffog is an amazing creature that combines the unique grace of a giraffe with the cheerful charm of a frog. Giraffog has a great sense of balance and impressive height, allowing him to discover new corners of majestic trees and explore scenic expanses. With its unusual appearance and keen intelligence."
+father = "Лягушка"
+mother = "Жираф"
+enabled = false

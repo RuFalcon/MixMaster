@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Koshlik.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Кошлик"
+en_name = "Koshlik"
+description = "Кошлик сочетает в себе ловкость и игривость кролика с уютом и независимостью кота. У Кошлика пушистая и мягкая шерсть кота, украшенная длинными ушками и милым хвостиком кролика. Его острые уши и ласковый взгляд делают его неповторимым и привлекательным существом. Кошлик обожает проводить время на свежем воздухе"
+en_description = "Koshlik combines the agility and playfulness of a rabbit with the coziness and independence of a cat. Koshlik has the fluffy and soft fur of a cat, adorned with long ears and a cute bunny tail. His pointy ears and affectionate gaze make him a unique and attractive creature. Koshlik loves to spend time in the fresh air"
+father = "Кот"
+mother = "Кролик"
+enabled = false

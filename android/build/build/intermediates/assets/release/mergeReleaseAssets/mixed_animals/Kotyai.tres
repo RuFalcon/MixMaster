@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Kotyai.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Котяй"
+en_name = "Kotyai"
+description = "Котяй сочетает в себе пушистость и игривость кота с милыми крылышками и желтым пухом цыплёнка. У Котяя есть маленькие крылышки и мягкие ушки, а его тело покрыто нежным пушком. Котяй обитает в волшебных садах и на солнечных лужайках. Он любит бегать по траве, ловя бабочек, и порхать среди цветов, издавая весёлые чирикающие звуки"
+en_description = "Kotyai combines the fluffiness and playfulness of a cat with cute wings and yellow chick fluff. Kotyai has little wings and soft ears, and his body is covered with soft fluff. Kitten lives in magical gardens and sunny lawns. He likes to run through the grass, catching butterflies, and flutter among the flowers, making cheerful chirping sounds"
+father = "Цыплёнок"
+mother = "Кот"
+enabled = false

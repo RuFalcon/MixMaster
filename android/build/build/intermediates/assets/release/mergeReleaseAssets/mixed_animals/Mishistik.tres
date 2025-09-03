@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Mishistik.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Мышистик"
+en_name = "Myshystik"
+description = "Этот волшебный зверёк сочетает в себе мощное тело медведя с мягкой шерстью и небольшими размерами мыши. У него есть острые клыки медведя и маленькие лапки с невероятной ловкостью мыши. Благодаря своим маленьким размерам, он может прятаться в самых укромных местах и избегать опасности"
+en_description = "This magical animal combines the powerful body of a bear with the soft fur and small size of a mouse. He has sharp bear fangs and small paws with the incredible agility of a mouse. Thanks to his small size, he can hide in the most secluded places and avoid danger"
+father = "Медведь"
+mother = "Мышь"
+enabled = false

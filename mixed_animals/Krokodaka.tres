@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Krokodaka.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Крокодака"
+en_name = "Crocodaca"
+description = "У Крокодаки есть крепкие лапы крокодила и милые ушки собаки. Крокодака обитает у водоёмов и в лесу, где он проводит время, играя с другими зверятами и охраняя свою территорию. Он любит плавать и гоняться за палками, а также умеет быть верным другом"
+en_description = "Crocodaca has strong crocodile paws and cute dog ears. Crokodaka lives near bodies of water and in the forest, where he spends his time playing with other animals and guarding his territory. He loves to swim and chase sticks, and can be a loyal friend as well"
+father = "Крокодил"
+mother = "Собака"
+enabled = false

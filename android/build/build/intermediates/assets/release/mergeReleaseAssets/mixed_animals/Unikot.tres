@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Unikot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Юникот"
+en_name = "Unicot"
+description = "У Юникота пушистая шерсть кота, украшенная мягкими искристыми ушками единорога и блестящим рогом на лбу. Его величественная осанка и волшебный вид делают его настоящим магическим существом. Юникот обладает невероятной магической силой, которая проявляется в его способности приносить удачу и радость окружающим"
+en_description = "Unicot has fluffy cat fur adorned with soft sparkly unicorn ears and a shiny horn on his forehead. His majestic posture and magical appearance make him a true magical creature. Unicot has incredible magical powers, which manifest themselves in his ability to bring luck and joy to those around him"
+father = "Кот"
+mother = "Единорог"
+enabled = false

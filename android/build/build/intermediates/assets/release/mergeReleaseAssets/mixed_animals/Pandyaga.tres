@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pandyaga.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пандяга"
+en_name = "Pandyaga"
+description = "Пандяга – это удивительное существо, которое сочетает в себе крошечную и ловкую лягушку с милой и мягкой пандой. Пандяга обитает в густых тропических лесах, где её маленькие лапки и умение прыгать помогают ей исследовать лабиринты лесной подстилки. Она любит принимать душ в лужах и купаться в ручьях, оставаясь всегда мила и игрива"
+en_description = "The Pandyaga is an amazing creature that combines a tiny and agile frog with a cute and cuddly panda. The Pandyaga lives in dense rainforests, where her little paws and hopping skills help her explore the mazes of the forest floor. She loves to shower in puddles and bathe in streams, remaining always cute and playful"
+father = "Лягушка"
+mother = "Панда"
+enabled = false

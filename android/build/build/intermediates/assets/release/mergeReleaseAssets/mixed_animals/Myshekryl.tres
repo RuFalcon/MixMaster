@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Myshekryl.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Мышекрыл"
+en_name = "Mouse Wing"
+description = "Мышекрыл сочетает в себе яркое оперение и лёгкость синицы с маленьким, проворным телом и ушками мыши. У Мышекрыла есть крылышки синицы и длинный хвостик мыши. Мышекрыл обитает в волшебных лесах и цветущих полях. Он любит исследовать самые укромные уголки природы, летая от цветка к цветку и пробираясь по узким тропинкам"
+en_description = "The Mouse Wing combines the bright plumage and lightness of a tit with the small, nimble body and ears of a mouse. Mouse Wing has the wings of a tit and the long tail of a mouse. Mouse Wing lives in magical forests and flowering fields. He likes to explore the most secluded corners of nature, flying from flower to flower and snaking along narrow paths"
+father = "Синица"
+mother = "Мышь"
+enabled = false

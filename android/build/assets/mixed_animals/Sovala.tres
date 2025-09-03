@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovala.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Совала"
+en_name = "Sovala"
+description = "Его глаза, как у совы, большие и мудрые, светятся в темноте, помогая ему видеть даже в самых густых лесах. Его когти острые и крепкие, позволяющие ему уверенно цепляться за ветви деревьев, а крылья покрыты перьями, которые делают его полёт бесшумным и грациозным."
+en_description = "His owl-like eyes, large and wise, glow in the dark, helping him see even in the densest of forests. His claws are sharp and strong, allowing him to cling to tree branches with confidence, and his wings are covered with feathers that make his flight silent and graceful."
+father = "Коала"
+mother = "Сова"
+enabled = false

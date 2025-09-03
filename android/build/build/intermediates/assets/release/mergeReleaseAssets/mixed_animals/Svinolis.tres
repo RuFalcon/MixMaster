@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Svinolis.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Свинолис"
+en_name = "Pigolis"
+description = "Свинолис — это удивительный синтез двух разных миров: лукавой лисицы и дружелюбной свиньи. Его тело покрыто густой шерстью, усы и уши напоминают лисью морду, но его черты более круглые и добрые, как у свиньи. Свинолис обладает умными глазами, которые всегда готовы к приключениям и исследованиям"
+en_description = "The Pigolis is an amazing synthesis of two different worlds: the sly fox and the friendly pig. His body is covered with thick fur, whiskers and ears resemble a fox's face, but his features are more round and kind like a pig's. Pigolis has intelligent eyes that are always ready for adventure and exploration"
+father = "Лиса"
+mother = "Свинья"
+enabled = false

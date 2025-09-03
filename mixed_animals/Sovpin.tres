@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovpin.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Совпина"
+en_name = "Sowpina"
+description = "Крылья Совпины, хоть и короткие, позволяют ей летать, а черно-белая расцветка создает эффективное маскирование как на суше, так и в воде. Совпина любит проводить время как на скалах берега, так и в воде, плавая среди льдин и подводных глубин. Ее стремление к путешествиям и исследованиям сочетается с мудростью совы"
+en_description = "Sowpina's wings, though short, allow it to fly, and its black and white coloration creates effective camouflage both on land and in the water. Sowpina enjoys spending time both on the rocks of the shore and in the water, swimming among ice floes and underwater depths. Her eagerness to travel and explore is matched by the owl's wisdom"
+father = "Сова"
+mother = "Пингвин"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovolis.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Соволис"
+en_name = "Sovolis"
+description = "Соволис — загадочное создание, сочетающее в себе хитрость лисы и мудрость совы. Его шерсть пушиста и мягка, окрашена в теплые оттенки коричневого и белого, создавая иллюзию перьев. У Соволиса острые уши и крупные глаза, напоминающие глаза совы, всегда озарены некой загадочной мудростью. Он способен мастерски скрываться в тени и вести наблюдения"
+en_description = "Sovolis is a mysterious creature that combines the cunning of a fox with the wisdom of an owl. His fur is fluffy and soft, colored in warm shades of brown and white, creating the illusion of feathers. Sovolis has pointy ears and large owl-like eyes, always illuminated by some mysterious wisdom. He is adept at lurking in the shadows and making observations"
+father = "Лиса"
+mother = "Сова"
+enabled = false

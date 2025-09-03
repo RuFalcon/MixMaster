@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sobakor.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Собакор"
+en_name = "Sobakor"
+description = "Представьте себе Собакора, удивительного существа, которое сочетает в себе доброту и преданность собаки с умиротворяющим теплом и нежностью коровы. Собакор обожает заботиться о других и всегда готов помочь. Он лучший друг, с которым можно разделить свои радости и горести. Собакор обладает невероятной энергией и любопытством"
+en_description = "Imagine the Sobakor, an amazing creature that combines the kindness and devotion of a dog with the calming warmth and tenderness of a cow. Sobakor loves to care for others and is always willing to help. He is a best friend with whom you can share your joys and sorrows. Sobakor has incredible energy and curiosity"
+father = "Корова"
+mother = "Собака"
+enabled = false

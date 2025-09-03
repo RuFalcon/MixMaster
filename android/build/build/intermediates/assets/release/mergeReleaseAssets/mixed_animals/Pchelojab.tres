@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pchelojab.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пчеложаб"
+en_name = "Pchelojab"
+description = "Этот зверёк сочетает в себе полосатое тельце пчелы с пушистым тельцем лягушки и усиками пчелы. У него есть большие глаза и длинный язык лягушки, а также лёгкие крылья пчелы. Пчеложаб обитает у водоёмов и в цветущих лугах, где она летает над водной гладью"
+en_description = "This critter combines the striped body of a bee with the fluffy body of a frog and the antennae of a bee. It has the large eyes and long tongue of a frog and the light wings of a bee. The Pchelojab lives near bodies of water and in flowering meadows, where it flies over the water surface"
+father = "Пчела"
+mother = "Лягушка"
+enabled = false

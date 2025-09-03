@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Ovchishka.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Овчишка"
+en_name = "Ovchishka"
+description = "Представь себе волшебное существо — гибрид медведя и овцы, которого зовут Овчишка! Этот удивительный зверь сочетает в себе пушистую коричневую шерсть медведя с пушистым белым мехом овцы. У него есть крепкие лапы медведя и мягкие рога овцы."
+en_description = "Imagine a magical creature - a bear and sheep hybrid called Ovchishka! This amazing animal combines the fluffy brown fur of a bear with the fluffy white fur of a sheep. He has the strong paws of a bear and the soft horns of a sheep."
+father = "Медведь"
+mother = "Овца"
+enabled = false

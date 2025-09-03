@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovokot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Совокот"
+en_name = "Owlcat"
+description = "Совокот объединяет в себе мудрость и таинственность совы с изяществом и независимостью кота. У Совокота мягкая и пушистая шерсть кота, украшенная острыми ушами и мудрым взглядом совы, а его ловкие лапы и острый ум помогают ему быть всегда на стороне знаний. Совокот любит проводить время на ночных прогулках, исследуя тайны и загадки ночного леса"
+en_description = "Owlcat combines the wisdom and mystery of an owl with the grace and independence of a cat. Owlcat has the soft and fluffy fur of a cat, adorned with pointy ears and the wise gaze of an owl, and his nimble paws and sharp mind help him to always be on the side of knowledge. Owlcat loves to spend his time on night walks, exploring the mysteries and riddles of the night forest"
+father = "Кот"
+mother = "Сова"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Oulkov.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Оулков"
+en_name = "Owlcove"
+description = "Ее тело покрыто густым мягким мехом, окрашенным в теплые оттенки коричневого и серого цветов, с характерными черными пятнами, как у коровы, но с мягкими перьями и крыльями совы. Оулков обладает невероятным чутким слухом и отличным ночным зрением, характерными для совы, и спокойным характером коровы"
+en_description = "Its body is covered in thick, soft fur colored in warm shades of brown and gray, with distinctive black spots like a cow, but with the soft feathers and wings of an owl. The Owlcove has the incredible keen hearing and excellent night vision characteristic of an owl, and the calm nature of a cowbird"
+father = "Корова"
+mother = "Сова"
+enabled = false

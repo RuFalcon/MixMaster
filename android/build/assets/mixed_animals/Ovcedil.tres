@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Ovcedil.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Овцедил"
+en_name = "Ovcedil"
+description = "У него есть крокодилья пасть и завитый хвостик овцы. Овцедил обитает на лугах и у рек, где он пасётся на зелёной траве и плавает в воде. Он любит прыгать по холмам и играть с другими животными"
+en_description = "It has the mouth of a crocodile and the curled tail of a sheep. The Ovcedil lives in meadows and by rivers, where it grazes on green grass and swims in water. He likes to jump on hills and play with other animals"
+father = "Крокодил"
+mother = "Овца"
+enabled = false

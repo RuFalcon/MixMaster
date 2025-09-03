@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Slonodog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Слонодог"
+en_name = "Elephantdog"
+description = "Слонодог — могучий и дружелюбный гибрид, сочетающий в себе силу слона и верность собаки. Его громадное тело покрыто густой, мягкой шерстью, напоминающей пушистые облака, а его удивительные ушки с веселыми клубками шерсти кажутся словно мягкие подушечки. Этот удивительный гибрид обладает силой слона, позволяющей ему нести тяжести"
+en_description = "The Elephantdog is a powerful and friendly hybrid that combines the strength of an elephant with the loyalty of a dog. His enormous body is covered with thick, soft fur that resembles fluffy clouds, and his amazing ears with funny tufts of fur seem like soft pads. This amazing hybrid has the strength of an elephant, allowing him to carry heavy weights"
+father = "Собака"
+mother = "Слон"
+enabled = false

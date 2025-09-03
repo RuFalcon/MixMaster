@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Ovchar.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Овчар"
+en_name = "Ovchar"
+description = "Шерстистый друг, которого ты никогда не ожидал! Собака с мягкой, пушистой шерстью, как у овцы. Его мягкая шерсть приятна на ощупь, и он всегда будет преданно следовать за тобой, как верный пастушеский пёс. Он любит бегать и играть, как настоящая собака, но его мягкая и тёплая шерсть сделает его твоим идеальным спутником на холодные вечера у камина"
+en_description = "A woolly friend you never expected! A dog with soft, fluffy fur like a sheep. His soft fur is pleasant to the touch, and he will always follow you faithfully like a loyal shepherd dog. He loves to run and play like a real dog, but his soft and warm coat will make him your perfect companion for cold evenings by the fireplace"
+father = "Собака"
+mother = "Овца"
+enabled = false

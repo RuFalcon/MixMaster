@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pchelosvin.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пчелосвин"
+en_name = "Pchelosvin"
+description = "Пчелосвин сочетает в себе пушистую шерсть свиньи с полосатым тельцем и усиками пчелы. У него есть уши свиньи и лёгкие крылья пчелы. Она обитает в уютном улье на полях, где собирает сладкий нектар и любит копаться в земле в поисках вкусных корней"
+en_description = "Pchelosvin combines the fluffy fur of a pig with the striped body and antennae of a bee. It has the ears of a pig and the lightweight wings of a bee. It lives in a cozy hive in the fields where it gathers sweet nectar and loves to dig in the ground in search of tasty roots"
+father = "Пчела"
+mother = "Свинья"
+enabled = false

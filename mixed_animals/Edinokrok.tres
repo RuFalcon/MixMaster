@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Edinokrok.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Единокрок"
+en_name = "Edinokrok"
+description = "Этот удивительный зверь сочетает в себе острые зубы и мощные лапы крокодила с блестящим рогом и белоснежной гривой единорога. У него есть крокодилья пасть и сверкающее тело, покрытое волшебной чешуёй. Единокрок обитает в магических лесах и у сказочных озёр, где он любит плавать в прозрачных водах и бегать по зелёным лугам"
+en_description = "This amazing beast combines the sharp teeth and powerful paws of a crocodile with the shiny horn and snow-white mane of a unicorn. It has a crocodile mouth and a glittering body covered in magical scales. Edinokrok lives in magical forests and by fairy lakes, where he likes to swim in clear waters and run through green meadows"
+father = "Крокодил"
+mother = "Единорог"
+enabled = false

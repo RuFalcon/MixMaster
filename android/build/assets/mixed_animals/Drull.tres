@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Drull.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Друль"
+en_name = "Drule"
+description = "Этот уникальный зверь сочетает в себе пушистое тело и рога оленя с полосатым тельцем и крыльями пчелы. Друль обитает в глубоких лесах и на цветущих полянах, где он бодрствует в раннем утреннем тумане и собирает нектар с цветов. Он медленно прогуливается между деревьями, шмыгает своим носом и приносит с собой сказочное чувство уюта"
+en_description = "This unique animal combines the furry body and antlers of a deer with the striped body and wings of a bee. The Drule lives in deep forests and flowering meadows, where it stays awake in the early morning mist and collects nectar from flowers. He strolls slowly between the trees, sniffing his nose and bringing with him a dreamy sense of coziness"
+father = "Пчела"
+mother = "Олень"
+enabled = false

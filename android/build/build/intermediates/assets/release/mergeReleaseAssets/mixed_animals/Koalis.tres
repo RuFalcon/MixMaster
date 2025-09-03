@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Koalis.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Коалис"
+en_name = "Koalis"
+description = "Коалис — загадочное существо леса, которое сочетает в себе изысканную хитрость лисы и невинность коалы. Его мех имеет мягкую текстуру, как у коалы, но окрашен в теплые оттенки огненной листвы, что делает его незабываемым зрелищем в густых зарослях леса. Он любит висеть на ветках деревьев и наблюдать за происходящим внизу"
+en_description = "The Koalis is a mysterious creature of the forest that combines the exquisite cunning of the fox with the innocence of the koala. His fur has a soft texture like a koala's, but is colored in warm shades of fiery foliage, making him an unforgettable sight in the dense thickets of the forest. He likes to hang on tree branches and watch the action below"
+father = "Лиса"
+mother = "Коала"
+enabled = false

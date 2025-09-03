@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Ovcokot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Овцекот"
+en_name = "Sheepcat"
+description = "Овцекот обладает пушистой шерстью овцы и изящными чертами кота. У Овцекота мягкая и теплая шерсть овцы, украшенная изысканными котовыми чертами, такими как острый носик и проницательные глаза. Овцекот обожает проводить время как в уютном домашнем тепле, так и на просторных лугах. Он любит пушистую шерсть, которая всегда приносит ему комфорт"
+en_description = "Sheepcat has the fluffy fur of a sheep and the graceful features of a cat. The Sheepcat has soft and warm sheep fur adorned with exquisite cat features such as a sharp nose and discerning eyes. The Sheepcat loves to spend time in the cozy warmth of his home as well as in spacious meadows. He loves the fluffy wool that always brings him comfort"
+father = "Кот"
+mother = "Овца"
+enabled = false

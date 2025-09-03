@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Girelf.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жирельф"
+en_name = "Girelf"
+description = "Представь себе Жирельфа – это загадочное существо, которое сочетает в себе элегантность и изящество дельфина с изумрудной грацией жирафа. Его длинная, гибкая шея и грациозные плавники делают его легким и быстрым в воде. Жирельф обладает яркими, интеллигентными глазами и умом дельфина, но также обладает спокойствием и мудростью жирафа"
+en_description = "Imagine the Girelf, a mysterious creature that combines the elegance and grace of a dolphin with the emerald grace of a giraffe. Its long, flexible neck and graceful fins make it light and fast in the water. The Girelf has the bright, intelligent eyes and intelligence of a dolphin, but also has the calmness and wisdom of a giraffe"
+father = "Дельфин"
+mother = "Жираф"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Slonyasher.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Слонящер"
+en_name = "Crocophant"
+description = "Этот удивительный зверь сочетает в себе острое зубастое пастью крокодила с массивным телом и длинным хоботом слона. Крокофант обитает в тропических лесах и у водоёмов, где он проводит время, купаясь и играя в воде. Он любит путешествовать по джунглям и исследовать новые места"
+en_description = "This amazing animal combines the sharp-toothed mouth of a crocodile with the massive body and long trunk of an elephant. The Crocophant lives in rainforests and near bodies of water, where it spends its time swimming and playing in the water. He loves traveling through the jungle and exploring new places"
+father = "Крокодил"
+mother = "Слон"
+enabled = false

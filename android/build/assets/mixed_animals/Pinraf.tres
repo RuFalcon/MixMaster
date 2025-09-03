@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pinraf.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пинраф"
+en_name = "Pinraf"
+description = "Представьте себе Пинрафа — необычное существо, которое сочетает в себе элегантность жирафа и очарование пингвина. Пинраф живет на заснеженных равнинах, где его высокий рост позволяет ему видеть за многие километры. Благодаря своим мощным ногам, он легко передвигается по ледяной поверхности, скользя, как настоящий пингвин"
+en_description = "Imagine Pinraf, an unusual creature that combines the elegance of a giraffe with the charm of a penguin. Pinraf lives on snowy plains where his tall stature allows him to see many kilometers away. Thanks to its powerful legs, it moves easily on the icy surface, gliding like a real penguin"
+father = "Жираф"
+mother = "Пингвин"
+enabled = false

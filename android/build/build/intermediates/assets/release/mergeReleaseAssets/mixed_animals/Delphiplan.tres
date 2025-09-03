@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Delphiplan.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Дельфиплан"
+en_name = "Delphiplane"
+description = "Дельфиплан сочетает в себе яркое оперение синицы с гладким телом и плавниками дельфина. У него есть крылышки синицы и хвост дельфина. Дельфиплан обитает в морях и на волшебных пляжах, где летает над волнами и ныряет в голубые воды. Он дружелюбный и игривый, всегда готов к новым приключениям и забавам"
+en_description = "Delphiplane combines the brightly colored plumage of a tit with the sleek body and fins of a dolphin. It has the wings of a tit and the tail of a dolphin. The Delphiplane lives in the seas and on magical beaches where it flies above the waves and dives into the blue waters. He is friendly and playful, always ready for new adventures and fun"
+father = "Синица"
+mother = "Дельфин"
+enabled = false

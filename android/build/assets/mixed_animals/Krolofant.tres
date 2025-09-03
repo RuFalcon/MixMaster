@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Krolofant.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Кролофант"
+en_name = "Crolophant"
+description = "Кролофант – дружелюбный и любознательный обитатель леса, с гигантскими ушами и маленькими пушистыми хвостиком и лапками. Его сердце слона наполняет его силой и мудростью, а легкий и изящный стиль кролика помогает ему быть быстрым и ловким. Кролофант любит исследовать новые места, всегда готов помочь друзьям"
+en_description = "Crolophant is a friendly and inquisitive forest dweller, with giant ears and small fluffy tail and paws. His elephant heart fills him with strength and wisdom, and his light and graceful rabbit style helps him to be quick and agile. Crolophant loves to explore new places, always ready to help his friends"
+father = "Слон"
+mother = "Кролик"
+enabled = false

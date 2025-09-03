@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Krosvik.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Кросвик"
+en_name = "Kroswick"
+description = "Кросвик — это забавное создание с телом кролика и мордочкой свиньи. Его мягкая шерсть покрыта узорами, напоминающими цветы, а на его лице всегда играет улыбка. У кросвика есть огромные искристые глаза, полные любопытства и доброты. Он обладает забавными прыжками кролика и любопытством свиньи, всегда готов исследовать мир вокруг себя"
+en_description = "Kroswick is a funny creature with the body of a rabbit and the face of a pig. His soft fur is covered with flower-like patterns and he always has a smile on his face. The Kroswick has huge sparkling eyes full of curiosity and kindness. He has the funny hops of a rabbit and the curiosity of a pig, always ready to explore the world around him"
+father = "Свинья"
+mother = "Кролик"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Svinozavr.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Свинозавр"
+en_name = "Porkosaurus"
+description = "Этот чудесный зверёк сочетает в себе острые зубы и мощные лапы крокодила с розовым телом и милым пятачком свиньи. Свинозавр обитает в болотах и на лугах, где он любит валяться в грязи и купаться в прудах. Он любит исследовать окрестности, копая землю своим пятачком и играя с другими животными"
+en_description = "This marvelous animal combines the sharp teeth and powerful paws of a crocodile with the pink body and cute snout of a pig. Porkosaurus lives in swamps and meadows, where he loves to wallow in mud and swim in ponds. He likes to explore his neighborhood by digging in the ground with his snout and playing with other animals"
+father = "Крокодил"
+mother = "Свинья"
+enabled = false

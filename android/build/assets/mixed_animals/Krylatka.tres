@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Krylatka.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Крылатка"
+en_name = "Krylatka"
+description = "Крылатка сочетает в себе нежность и лёгкость цыплёнка с изяществом и грацией оленя. У Крылатки мягкая и пушистая шерсть, украшенная оленячьими рогами и небольшими крылышками. Крылатка обитает в загадочных лесах и на полянах, освещённых лучами утреннего солнца. Она любит прыгать по зелёной траве и поглощать знания"
+en_description = "Krylatka combines the tenderness and lightness of a chicken with the grace and elegance of a deer. It has a soft and fluffy coat adorned with deer antlers and small wings. Krylatka lives in mysterious forests and glades illuminated by the rays of the morning sun. It loves to hop on the green grass and absorb knowledge"
+father = "Цыплёнок"
+mother = "Олень"
+enabled = false

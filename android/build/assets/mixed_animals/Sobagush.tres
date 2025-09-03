@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sobagush.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Собагуш"
+en_name = "Sobagush"
+description = "Собагуш — загадочное создание, сочетающее в себе игривость собачьего нрава и таинственность лягушачьего характера. Ее пушистая шерсть украшена яркими пятнами водяного зеленого цвета, а глаза сверкают загадочным светом, словно отражая внутренний огонь искреннего любопытства"
+en_description = "The Sobagush is a mysterious creature that combines the playfulness of a dog's disposition with the mystery of a frog's character. Its fluffy coat is decorated with bright spots of water green color, and its eyes sparkle with mysterious light, as if reflecting the inner fire of sincere curiosity"
+father = "Собака"
+mother = "Лягушка"
+enabled = false

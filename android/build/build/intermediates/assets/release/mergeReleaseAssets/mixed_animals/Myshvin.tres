@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Myshvin.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Мышьвин"
+en_name = "Mouseween"
+description = "Мышьвин имеет маленькое и пушистое тело, похожее на тело мыши, но с пятнистой кожей, напоминающей свинью. Её ушки круглые и подвижные, как у мыши, а мордашка украшена розовым носиком и небольшими сверкающими глазками. Этот удивительный гибрид обладает хваткой и скоростью мыши, но в то же время обожает купаться в грязи, как свинья"
+en_description = "Mouseween has a small and fluffy body similar to that of a mouse, but with spotted skin reminiscent of a pig. Her ears are round and movable like a mouse's, and her face is decorated with a pink spout and small sparkling eyes. This amazing hybrid has the grip and speed of a mouse, but also loves to swim in the mud like a pig"
+father = "Мышь"
+mother = "Свинья"
+enabled = false

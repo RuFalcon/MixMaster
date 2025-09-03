@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pigvilla.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пингвилла"
+en_name = "Pinguilla"
+description = "Пингвилла сочетает в себе черно-белое оперение пингвина с полосатым тельцем и усиками пчелы. У него есть плавные движения пингвина и легкие крылья пчелы. Пингвилла обитает в холодных водах Антарктики и на цветущих лугах"
+en_description = "Pinguilla combines the black and white plumage of a penguin with the striped body and antennae of a bee.  It has the smooth movements of a penguin and the lightweight wings of a bee. The Pinguilla lives in the cold waters of Antarctica and in flowering meadows"
+father = "Пчела"
+mother = "Пингвин"
+enabled = false

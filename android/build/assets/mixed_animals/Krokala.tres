@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Krokala.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Крокала"
+en_name = "Crocola"
+description = "Этот весёлый зверёк сочетает в себе острые зубы и крепкие лапы крокодила с пушистым телом и милой мордашкой коалы. Крокола обитает в тропических лесах, где он лазает по деревьям и проводит время, обнимаяся с ветвями и поедая листья эвкалипта. Он любит плавать в болотах и общаться с другими обитателями джунглей"
+en_description = "This fun animal combines the sharp teeth and strong paws of a crocodile with the furry body and cute face of a koala. The Crocola lives in the rainforest, where it climbs trees and spends its time hugging branches and eating eucalyptus leaves. He loves swimming in swamps and socializing with other jungle creatures"
+father = "Крокодил"
+mother = "Коала"
+enabled = false

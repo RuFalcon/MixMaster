@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovyaga.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Совяга"
+en_name = "Sovyaga"
+description = "Совяга - загадочное создание, воплощающее в себе необычное сочетание мудрости совы и загадочности лягушки. Её мягкие перья и крупные глаза напоминают о совиной мудрости, а легкие, пружинящие лапы и длинный, округлый язык придают ей обаяние лягушки. Совяга способна бесшумно парить в воздухе, а также ловко плавать в воде"
+en_description = "The Sovyaga is a mysterious creature that embodies an unusual combination of owl wisdom and frog mystery. Its soft feathers and large eyes are reminiscent of owl wisdom, while its light, springy legs and long, rounded tongue give it the charm of a frog. The Sovyaga can hover silently in the air and also swim nimbly in water"
+father = "Лягушка"
+mother = "Сова"
+enabled = false

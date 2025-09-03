@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Kotomed.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Котомед"
+en_name = "Kotomed"
+description = "Этот мишка-кот имеет пушистую кфиолетовую шерсть и гибкое тело, как у кота. У него есть милые ушки, острые коготки и длинный хвост. Он любит мурлыкать, когда его гладят, и ловко лазает по деревьям"
+en_description = "This cat bear has fluffy kphiolet fur and a flexible body like a cat. He has cute ears, sharp claws and a long tail. He likes to purr when stroked and is agile at climbing trees"
+father = "Медведь"
+mother = "Кот"
+enabled = false

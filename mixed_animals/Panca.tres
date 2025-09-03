@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Panca.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Панца"
+en_name = "Panza"
+description = "Панца — это мягкое, пушистое создание с черно-белой окраской панды и кудрявой, белоснежной шерстью овцы. Его круглое мордашко и крупные, нежные глаза могут растопить сердце любого. Панцы известны своим мирным и дружелюбным нравом. Они часто блуждают по полям и лугам, пасутся вместе с овцами"
+en_description = "Panza is a soft, fluffy creature with the black and white coloring of a panda and the curly, snow-white fur of a sheep. His round face and large, gentle eyes can melt anyone's heart. Panzas are known for their peaceful and friendly disposition. They often roam the fields and meadows, grazing with the sheep"
+father = "Панда"
+mother = "Овца"
+enabled = false

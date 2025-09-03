@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pchelik.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пчелик"
+en_name = "Pchelic"
+description = "Пчелик сочетает в себе мягкую пушистую шерсть кролика с полосатым тельцем и усиками пчелы. У него есть длинные уши кролика и легкие крылья пчелы. Он дружелюбный и любознательный, всегда готов к новым забавным играм и исследованиям"
+en_description = "Pchelic combines the soft fluffy fur of a rabbit with the striped body and antennae of a bee. He has long rabbit ears and lightweight bee wings. He is friendly and inquisitive, always ready for new fun games and explorations"
+father = "Пчела"
+mother = "Кролик"
+enabled = false

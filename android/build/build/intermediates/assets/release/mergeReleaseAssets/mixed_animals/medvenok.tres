@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Medvenok.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Медвенок"
+en_name = "Medvenok"
+description = "Этот мишка имеет пушистую коричневую шерсть, но у него есть маленькие крылышки и жёлтые перышки, как у цыплёнка. Он любит бегать и играть, издавая забавные звуки, как маленький цыплёнок"
+en_description = "This bear has fluffy brown fur, but he has little wings and yellow feathers like a chicken. He loves to run and play, making funny noises like a little chicken"
+father = "Медведь"
+mother = "Цыплёнок"
+enabled = false

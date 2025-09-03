@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Krop.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Кроп"
+en_name = "Krop"
+description = "У Кропа пушистая мягкая шерстка кролика и маленький клювик, который невольно вызывает улыбку. Кроп живёт в уютном норке среди цветущих полян и дружит со всеми зверьками леса. Он обожает прыгать по зелёным лугам и исследовать тёмные заросли"
+en_description = "Krop has fluffy soft rabbit fur and a small beak that makes you smile. Krop lives in a cozy burrow among flowery meadows and is friends with all the animals of the forest. He loves hopping through green meadows and exploring dark thickets"
+father = "Цыплёнок"
+mother = "Кролик"
+enabled = false

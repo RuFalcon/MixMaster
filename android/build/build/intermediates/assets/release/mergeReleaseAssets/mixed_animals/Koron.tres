@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Koron.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Корон"
+en_name = "Coron"
+description = "Представьте себе Корона — удивительное существо, сочетающее в себе черты коровы и енота. Корон имеет тело коровы, покрытое пятнистой черно-белой шерстью, но его лапы, хвост и мордочка напоминают енота: ловкие лапки с длинными пальцами, полосатый пушистый хвост и маска на мордочке"
+en_description = "Imagine Coron is an amazing creature that combines the features of a cow and a raccoon. Coron has the body of a cow covered with spotted black and white fur, but his paws, tail and face resemble a raccoon: nimble feet with long toes, striped fluffy tail and a mask on his face"
+father = "Корова"
+mother = "Енот"
+enabled = false

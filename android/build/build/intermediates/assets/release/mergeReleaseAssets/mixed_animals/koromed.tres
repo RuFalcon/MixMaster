@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Koromed.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Коромед"
+en_name = "Koromed"
+description = "Этот мишка-коровка имеет пушистую коричневую шерсть и симпатичные пятнышки, как у коровы. У него есть маленькие рожки и длинный хвост с кисточкой на конце. Он любит жевать траву и наслаждаться солнечными днями на лугу"
+en_description = "This cow bear has fluffy brown fur and cute spots like a cow. He has little horns and a long tail with a tassel on the end. He likes to chew grass and enjoy sunny days in the meadow"
+father = "Медведь"
+mother = "Корова"
+enabled = false

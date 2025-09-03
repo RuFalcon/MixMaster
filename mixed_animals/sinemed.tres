@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Sinemed.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Синемед"
+en_name = "Sinemed"
+description = "Этот мишка имеет пушистую шерсть и выглядит как маленький медведь, но с крылышками и ярким оперением, как у синицы. Он может летать высоко в небо и петь красивые песенки, как птичка. Такой мишка-синица очень дружелюбный, любит собирать ягоды и играть с другими животными в лесу"
+en_description = "This bear has fluffy fur and looks like a small bear, but with wings and colorful plumage like a tit. He can fly high into the sky and sing beautiful songs like a bird. This tit bear is very friendly, loves to pick berries and play with other animals in the forest"
+father = "Медведь"
+mother = "Синица"
+enabled = false

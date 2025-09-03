@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Sovilla.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Совилла"
+en_name = "Owlilla"
+description = "Совилла сочетает в себе мягкое перьевое покрывало совы с полосатым тельцем и усиками пчелы. У неё есть крупные мудрые глаза совы и лёгкие крылья пчелы. Совилла обитает в глухих лесах и на цветущих полянах. Она мудрая и таинственная, всегда готова помочь своим друзьям и поделиться своей мудростью"
+en_description = "Owlilla combines the soft feathery covering of an owl with the striped body and antennae of a bee. It has the large, wise eyes of an owl and the light wings of a bee. The Owlilla lives in deep forests and flowering meadows. She is wise and mysterious, always ready to help her friends and share her wisdom"
+father = "Пчела"
+mother = "Сова"
+enabled = false

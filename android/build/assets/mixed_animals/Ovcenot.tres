@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Ovcenot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Овценот"
+en_name = "Ovcenote"
+description = "Овценот — это веселый и любопытный гибрид, сочетающий в себе кудрявую шерсть овцы и ловкость енота. Его пушистый мех обладает приятным запахом луговых трав, а его умные глаза всегда полны исследовательского духа. Овценоты обожают приключения и готовы исследовать все уголки своего мира, пускаясь во все новые и новые забавные замыслы"
+en_description = "Ovcenote is a fun and curious hybrid that combines the curly coat of a sheep with the agility of a raccoon. Its fluffy fur has a pleasant smell of meadow grasses, and its intelligent eyes are always full of exploratory spirit. Ovcenote love adventure and are ready to explore all corners of their world, embarking on all kinds of fun new ventures"
+father = "Енот"
+mother = "Овца"
+enabled = false

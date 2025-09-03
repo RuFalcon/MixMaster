@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pinguikot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пингвикот"
+en_name = "Penguicot"
+description = "Пингвикот сочетает в себе удивительную грацию и хитрость пингвина с ловкостью и изяществом кота. У Пингвикота пушистая и мягкая шерсть кота, украшенная черными пятнами и яркими перьями пингвина. Его изящные движения и торжественная походка пингвина делают его неповторимым и загадочным созданием. Пингвикот обожает проводить время на льду"
+en_description = "Penguicot combines the amazing grace and cunning of a penguin with the agility and grace of a cat.  Penguicot has the fluffy and soft fur of a cat, adorned with black spots and brightly colored penguin feathers. His graceful movements and solemn penguin gait make him a unique and mysterious creature. Penguicot loves to spend time on the ice"
+father = "Кот"
+mother = "Пингвин"
+enabled = false

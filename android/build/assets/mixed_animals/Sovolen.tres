@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovolen.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Соволен"
+en_name = "Sowolen"
+description = "Соволены — это таинственные создания, которые преисполнены мудрости древних лесов. Их крики напоминают хрустальный звон, проникающий сквозь густую листву. Скользя незаметно по лесным тропам, Соволены превращаются в призраков ночи, охраняя свои укромные уголки от интриг и опасностей"
+en_description = "Sowolens are mysterious creatures that are infused with the wisdom of ancient forests. Their cries are like crystal ringing through the dense foliage. Gliding stealthily along the forest paths, the Sovolens become ghosts of the night, guarding their secluded corners from intrigue and danger"
+father = "Олень"
+mother = "Сова"
+enabled = false

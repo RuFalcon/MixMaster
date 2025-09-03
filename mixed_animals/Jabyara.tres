@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Jabyara.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Жабяра"
+en_name = "Gabyara"
+description = "Картинка для воображения: Представь огромного крокодила с лапками, способными прыгать на огромные расстояния. Это весёлый обитатель болот и водоёмов, который сочетает в себе храбрость крокодила и легкость лягушки. Он может плавать в мутных водах, как настоящий крокодил, но также и прыгать из листа в лист, будто самая ловкая лягушка"
+en_description = "Picture for imagination: Imagine a huge crocodile with legs that can jump great distances. It is a fun inhabitant of swamps and reservoirs that combines the courage of a crocodile with the lightness of a frog. It can swim in murky waters like a real crocodile, but it can also hop from leaf to leaf like the most agile of frogs"
+father = "Крокодил"
+mother = "Лягушка"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Korfin.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Корфин"
+en_name = "Korfin"
+description = "Корфин обладает необычным даром — он может свободно плавать по полям, словно по воде и приветствовать своих друзей танцем волн. Его голос наполнен мелодией, которая успокаивает сердца всех, кто его слышит. Корфин также обожает проводить время с людьми, играя и помогая им разгадывать загадки морского мира"
+en_description = "Korfin has an unusual gift - he can float freely across the fields as if on water and greet his friends with the dance of the waves. His voice is filled with a melody that soothes the hearts of all who hear it. Korfin also loves spending time with people, playing and helping them solve the mysteries of the marine world"
+father = "Корова"
+mother = "Дельфин"
+enabled = false

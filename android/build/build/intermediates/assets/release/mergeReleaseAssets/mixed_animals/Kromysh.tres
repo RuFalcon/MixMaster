@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Kromysh.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Кромышь"
+en_name = "Cromysh"
+description = "Кромышь обладает длинными и гибкими ушами, похожими на уши кролика, и пушистым хвостом. Его маленькое тело покрыто мягкой шерстью, а острые усы помогают ему чувствовать окружающую среду. Этот удивительный гибрид сочетает в себе скорость и ловкость кролика с интеллектом и ловкостью мыши"
+en_description = "The Cromysh has long and floppy ears, similar to those of a rabbit, and a fluffy tail. Its small body is covered with soft fur, and its sharp whiskers help it sense its environment. This amazing hybrid combines the speed and agility of a rabbit with the intelligence and dexterity of a mouse"
+father = "Мышь"
+mother = "Кролик"
+enabled = false

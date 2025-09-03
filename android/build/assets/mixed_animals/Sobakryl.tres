@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Sobakryl.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Собакрыл"
+en_name = "Sobakryl"
+description = "Собакрыл сочетает в себе яркое оперение синицы с пушистой шерстью и хвостом собаки. У него есть крылышки синицы и милые ушки собаки. Собакрыл обитает в солнечных садах и на цветущих лугах, где весело летает среди деревьев и бегает по траве. Собакрыл становится лучшим другом для всех детей"
+en_description = "The Sobakryl combines the brightly colored plumage of a tit with the fluffy fur and tail of a dog. It has tit wings and cute dog ears. The Sobakryl lives in sunny gardens and flowering meadows, where it flies merrily among the trees and runs through the grass. Sobakryl becomes the best friend for all children"
+father = "Синица"
+mother = "Собака"
+enabled = false

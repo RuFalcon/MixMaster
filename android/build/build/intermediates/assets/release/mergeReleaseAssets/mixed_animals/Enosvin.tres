@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Enosvin.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Еносвин"
+en_name = "Enosvin"
+description = "Еносвин — это веселый и лукавый создатель с телом свиньи и хвостом енота. Его шерсть пестрит разноцветными полосками, а его ушки расположены на голове так, что напоминают енота. Еносвин обладает ловкостью и хитростью енота, но при этом он так же любит пустяковые забавы, как и любопытная свинья"
+en_description = "Enosvin is a fun and sly creature with the body of a pig and the tail of a raccoon. His fur is mottled with colorful stripes, and his ears are positioned on his head in a way that resembles a raccoon. Enosvin has the agility and cunning of a raccoon, but is just as fond of trivia fun as a curious pig"
+father = "Свинья"
+mother = "Енот"
+enabled = false

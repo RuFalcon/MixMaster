@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Sherstekryl.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Шерстекрыл"
+en_name = "Sherstekryl"
+description = "Шерстекрыл сочетает в себе яркое оперение и лёгкость синицы с пушистой шерстью и добродушным характером овцы. У Шерстекрыла есть маленькие крылышки синицы и мягкая, кудрявая шерсть овцы. Шерстекрыл обитает на волшебных лугах и в зелёных лесах. Он любит летать среди цветов, собирая нектар, и мягко приземляться на траву, где щиплет сочные листочки"
+en_description = "The Sherstekryl combines the bright plumage and lightness of a tit with the fluffy wool and good-natured personality of a sheep. The Sherstekryl has the little wings of a tit and the soft, curly wool of a sheep. Sherstekryl lives in magical meadows and green forests. It likes to fly among flowers to collect nectar and land softly on grass where it nibbles juicy leaves"
+father = "Синица"
+mother = "Овца"
+enabled = false

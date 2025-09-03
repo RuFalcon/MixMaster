@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Krokofin.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Крокофин"
+en_name = "Crocophin"
+description = "Этот волшебный зверёк сочетает в себе острое зубастое пастью крокодила с изящным телом и лопастным хвостом дельфина. У него есть крепкие лапы крокодила и плавательные ласты дельфина. Крокофин обитает в тёплых морских водах, где он плавает среди кораллов и играет с рыбками. Он любит прыгать из воды и исследовать морские глубины"
+en_description = "This magical animal combines the sharp-toothed mouth of a crocodile with the graceful body and paddle tail of a dolphin. It has the sturdy paws of a crocodile and the swimming flippers of a dolphin. The Crocophin lives in warm sea waters where it swims among coral and plays with fish. He likes to jump out of the water and explore the depths of the sea"
+father = "Крокодил"
+mother = "Дельфин"
+enabled = false

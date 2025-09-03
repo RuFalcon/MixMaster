@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovelfin.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Совельфин"
+en_name = "Owlfin"
+description = "Представь себе Совельфина – загадочного создания, сочетающего в себе грацию и мудрость совы с ловкостью и энергией дельфина. Совельфин плавает в воздухе, словно сова, легко и бесшумно, но также может нырять глубоко под воду, используя силу и грацию дельфина"
+en_description = "Imagine Owlfin, a mysterious creature that combines the grace and wisdom of an owl with the agility and energy of a dolphin. The Owlfin swims through the air like an owl, easily and silently, but can also dive deep underwater with the strength and grace of a dolphin"
+father = "Дельфин"
+mother = "Сова"
+enabled = false

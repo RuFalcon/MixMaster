@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pcheloslon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пчелослон"
+en_name = "Pcheloslon"
+description = "Этот удивительный зверёк сочетает в себе крупное тело и длинный хобот слона с крыльями и усиками пчелы. Пчелослон обитает в дремучих тропических лесах и на просторных полях"
+en_description = "This amazing animal combines the large body and long trunk of an elephant with the wings and antennae of a bee. The Pcheloslon lives in dense tropical forests and vast fields"
+father = "Пчела"
+mother = "Слон"
+enabled = false

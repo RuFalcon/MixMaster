@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Girapan.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жирапан"
+en_name = "Girapan"
+description = "Жирапан имеет длинную шею и стройные ноги, как у жирафа, но ее тело покрыто пушистым черно-белым мехом, характерным для панды. У нее большие, выразительные глаза и круглая голова с милыми ушками. Жирапан живет в бамбуковых лесах и высоких саваннах, наслаждаясь как свежими листьями, так и сочными побегами бамбука"
+en_description = "Girapan has a long neck and slender legs like a giraffe, but her body is covered with fluffy black and white fur, characteristic of a panda. She has large, expressive eyes and a round head with cute ears. Girapan lives in bamboo forests and high savannahs, enjoying both fresh leaves and succulent bamboo shoots"
+father = "Жираф"
+mother = "Панда"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Delfis.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Делфис"
+en_name = "Delfis"
+description = "Представь себе Делфиса – загадочного обитателя лесных озёр и рек, способного плавать с лёгкостью дельфина и бегать по земле, как ловкий лис.  Делфис обладает интеллектом лиса и дружелюбием дельфина, что делает его отличным компаньоном для всех приключений, будь то плавание в океане или исследование таинственных лесов"
+en_description = "Imagine Delfis, a mysterious inhabitant of forest lakes and rivers, able to swim with the ease of a dolphin and run on land like a nimble fox.  Delfis has the intelligence of a fox and the friendliness of a dolphin, making him the perfect companion for all adventures, whether swimming in the ocean or exploring mysterious forests"
+father = "Дельфин"
+mother = "Лиса"
+enabled = false

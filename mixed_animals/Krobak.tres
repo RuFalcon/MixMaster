@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/krobak.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Кробак"
+en_name = "Krobak"
+description = "Кробак — это невероятно милый и игривый друг, сочетающий в себе самые прекрасные черты собаки и кролика. У него мягкая и пушистая шерсть, окрашенная в яркие и интересные оттенки, и длинные, подвижные уши, которые помогают ему ловить каждый звук в окружающем мире. Этот чудесный питомец обладает непревзойденной энергией и любознательным характером."
+en_description = "Krobak is an incredibly cute and playful friend who combines the most beautiful features of a dog and a rabbit. He has soft and fluffy fur, colored in bright and interesting shades, and long, mobile ears that help him catch every sound in the world around him. This wonderful pet has unrivaled energy and an inquisitive nature."
+father = "Собака"
+mother = "Кролик"
+enabled = false

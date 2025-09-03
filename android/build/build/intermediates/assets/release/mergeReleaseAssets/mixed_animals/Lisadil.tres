@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Lisadil.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Лисадил"
+en_name = "Lysadyl"
+description = "Этот волшебный зверёк сочетает в себе острое зубастое пастью крокодила с пушистым хвостом и хитрыми глазками лисы. У него есть крепкие лапы крокодила и гибкое тело лисы. Лисадил обитает в тёплых болотистых местах и на лугах, где он проводит время, лазая по деревьям и исследуя окружающую природу"
+en_description = "This magical animal combines the sharp-toothed mouth of a crocodile with the fluffy tail and sly eyes of a fox. It has the strong paws of a crocodile and the flexible body of a fox. The Lysadyl lives in warm swampy areas and meadows where it spends its time climbing trees and exploring its surroundings"
+father = "Крокодил"
+mother = "Лиса"
+enabled = false

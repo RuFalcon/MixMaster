@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Sovenok.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Совёнок"
+en_name = "Sovenok"
+description = "Совёнок сочетает в себе нежность и мягкость цыплёнка с мудростью и загадочностью совы. Совёнок обитает в уютных гнёздах на деревьях и любит наблюдать за окружающим миром с высоты. Он обожает летать по ночному небу и исследовать лесные тропинки в поисках приключений, а его мудрые глаза всегда готовы обучить чему-то новому."
+en_description = "Sovenok combines the tenderness and softness of a chick with the wisdom and mystery of an owl. The Sovenok lives in cozy nests in the trees and loves to observe the world around him from above. He loves to fly through the night sky and explore forest paths in search of adventure, and his wise eyes are always ready to teach something new."
+father = "Цыплёнок"
+mother = "Сова"
+enabled = false

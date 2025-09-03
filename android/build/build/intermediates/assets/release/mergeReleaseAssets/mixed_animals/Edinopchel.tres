@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Edinopchel.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Единопчёл"
+en_name = "Edinopchel"
+description = "Единопчёл сочетает в себе блестящий мех единорога с полосатым тельцем и усиками пчелы. У него есть мягкий рог единорога и лёгкие крылья пчелы. Единопчёл обитает в волшебных лесах и на цветущих полянах. Он добрый и мудрый, всегда готов помочь друзьям и защищать природу"
+en_description = "The Edinopchel combines the shiny fur of a unicorn with the striped body and antennae of a bee. It has the soft horn of a unicorn and the light wings of a bee. The Edinopchel dwells in magical forests and flowery meadows. He is kind and wise, always ready to help his friends and protect nature"
+father = "Пчела"
+mother = "Единорог"
+enabled = false

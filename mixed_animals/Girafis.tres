@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Girafis.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жирафис"
+en_name = "Giraffis"
+description = "Жирафис — удивительное существо, которое сочетает в себе изящество лисы и величие жирафа. Его окраска напоминает игру света на осенних листьях, создавая эффект таинственности и загадочности. Жирафис обладает хитростью и ловкостью лисы, но при этом его натура благородна и мудра, как у жирафа"
+en_description = "Giraffis is an amazing creature that combines the grace of a fox and the majesty of a giraffe. Its coloring resembles the play of light on autumn leaves, creating an effect of mystery and mystery. Giraffis has the cunning and agility of a fox, but his nature is as noble and wise as that of a giraffe"
+father = "Лиса"
+mother = "Жираф"
+enabled = false

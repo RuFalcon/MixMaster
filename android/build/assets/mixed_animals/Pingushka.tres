@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pingushka.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пингушка"
+en_name = "Penguishka"
+description = "Пингушка – это уникальное существо, сочетающее в себе плавность и элегантность пингвина с хитроумием и гибкостью лягушки. Её перья имеют черно-белую окраску, как у пингвина, но её тело и форма напоминают лягушку. Пингушка обитает на ледяных берегах, где её лапки помогают ей плавать и ловить рыбу, а её умение прыгать делает её отличной охотницей"
+en_description = "The Penguishka is a unique creature that combines the fluidity and elegance of the penguin with the cunning and flexibility of the frog.  Its feathers are black and white like the penguin's, but its body and shape resemble that of a frog. The Penguishka lives on icy shores, where its legs help it swim and fish, and its ability to leap makes it an excellent hunter"
+father = "Лягушка"
+mother = "Пингвин"
+enabled = false

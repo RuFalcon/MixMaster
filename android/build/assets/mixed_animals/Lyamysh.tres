@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Lyamysh.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Лямуш"
+en_name = "Lamush"
+description = "Лямуш – невероятно интересное создание, которое объединяет в себе легкость и грацию лягушки с проворством и хитростью мыши. Её мягкая шерсть и маленькие ушки напоминают о милой мышке, а длинные задние ноги и широкие лапы позволяют ей быстро и ловко передвигаться как по суше, так и в воде"
+en_description = "The Lamush is an incredibly interesting creature that combines the lightness and grace of a frog with the agility and cunning of a mouse. Its soft fur and small ears are reminiscent of a cute mouse, while its long hind legs and wide paws allow it to move quickly and nimbly both on land and in water"
+father = "Лягушка"
+mother = "Мышь"
+enabled = false

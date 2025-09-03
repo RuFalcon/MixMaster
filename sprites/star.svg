@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="128"
+   height="128"
+   viewBox="0 0 33.866666 33.866666"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25, custom)"
+   sodipodi:docname="star.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#282828"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="1"
+     inkscape:cx="-90"
+     inkscape:cy="-125.5"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       sodipodi:type="star"
+       style="fill:#ffffff;fill-opacity:1;stroke-width:0.264583"
+       id="path1"
+       inkscape:flatsided="false"
+       sodipodi:sides="4"
+       sodipodi:cx="64.598457"
+       sodipodi:cy="73.389961"
+       sodipodi:r1="59.630569"
+       sodipodi:r2="27.430059"
+       sodipodi:arg1="1.5643862"
+       sodipodi:arg2="2.3497843"
+       inkscape:rounded="0.05"
+       inkscape:randomized="0"
+       d="M 64.980694,133.01931 C 62.747454,133.03362 46.916468,94.478891 45.327206,92.909875 43.737944,91.340858 4.9834287,76.005438 4.969113,73.772198 4.9547973,71.538958 43.509527,55.707971 45.078544,54.11871 46.64756,52.529448 61.98298,13.774933 64.21622,13.760617 c 2.23324,-0.01432 18.064227,38.540414 19.653489,40.109431 1.589262,1.569016 40.343781,16.904436 40.358091,19.137676 0.0143,2.23324 -38.540413,18.064227 -40.109429,19.653489 -1.569017,1.589261 -16.904437,40.343777 -19.137677,40.358097 z"
+       transform="matrix(0.14198824,0,0,0.14198824,7.498677,8.1063461)" />
+  </g>
+</svg>

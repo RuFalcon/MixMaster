@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Lyagunot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Лягунот"
+en_name = "Lyagunot"
+description = "Лягунот – загадочное создание, которое сочетает в себе черты енота и лягушки. Лягунот имеет хвостик, который напоминает енотовый, но при этом он также способен сворачиваться и раздвигаться, помогая в маневрировании на земле и в воде. Его глаза, полные любопытства и ума, смотрят на мир с неповторимой интенсивностью"
+en_description = "The Lyagunot is a mysterious creature that combines features of a raccoon and a frog. The Lyagunot has a tail that resembles a raccoon's, but it is also able to curl and extend to help maneuver on land and in water. Its eyes, full of curiosity and intelligence, look at the world with a unique intensity"
+father = "Лягушка"
+mother = "Енот"
+enabled = false

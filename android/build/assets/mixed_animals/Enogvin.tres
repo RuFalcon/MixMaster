@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Enogvin.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Еногвин"
+en_name = "Enogvin"
+description = "Еногвин — это забавное создание с черно-белой шерстью, черными глазами, и характерным мордочным рисунком, напоминающим маску енота. Он обладает остроумным умом енота и любопытным нравом, но при этом обожает проводить время на льду и плавать в воде, точно как пингвин"
+en_description = "The Enogvin is a funny creature with black and white fur, black eyes, and a distinctive face pattern resembling a raccoon mask. He has the witty intelligence of a raccoon and a curious disposition, but loves to spend time on ice and swim in water just like a penguin"
+father = "Пингвин"
+mother = "Енот"
+enabled = false

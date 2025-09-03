@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Sovica.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Совица"
+en_name = "Sovica"
+description = "Этот удивительный гибрид объединяет в себе яркое оперение и лёгкость синицы с мудростью и ночным зрением совы. Он любит летать среди деревьев, наблюдая за звёздами и луной, а днём отдыхает в уютных гнёздах, спрятанных в листве. Его большие глаза и острое зрение помогают ему замечать даже самые мелкие детали, а его яркое оперение делает его заметным и красивым"
+en_description = "This amazing hybrid combines the bright plumage and lightness of the tit with the wisdom and night vision of the owl. He likes to fly among the trees, watching the stars and the moon, and during the day he rests in cozy nests hidden in the foliage. His large eyes and keen eyesight help him notice even the smallest details, and his brightly colored plumage makes him noticeable and beautiful"
+father = "Синица"
+mother = "Сова"
+enabled = false

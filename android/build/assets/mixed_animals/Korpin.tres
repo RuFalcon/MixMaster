@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Korpin.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Корпин"
+en_name = "Korpin"
+description = "Его тело покрыто черно-белой шерстью, напоминающей окрас пингвина, с мягким мехом и характерными белыми пятнами, как у коровы. Корпин обладает уникальной способностью как грациозно передвигаться по льду, скользя на своих крепких ногах, так и спокойно пастись на зелёных лугах. Он любит проводить время в холодных местах, наслаждаясь свежим воздухом"
+en_description = "Its body is covered in black and white fur, reminiscent of a penguin's coloring, with soft fur and distinctive white spots like a cow's. The Korpin has the unique ability to both move gracefully on the ice, gliding on its sturdy legs, and to graze quietly on green meadows. He loves to spend time in cold places enjoying the fresh air"
+father = "Корова"
+mother = "Пингвин"
+enabled = false

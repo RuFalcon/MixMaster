@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pchelis.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пчелис"
+en_name = "Pchelis"
+description = "Этот удивительный зверёк сочетает в себе хитрый характер лисы с полосатым тельцем и усиками пчелы. У него есть пушистая шерсть лисы и лёгкие крылья пчелы. Она умна и ловка, но также дружелюбна и всегда готова помочь друзьям"
+en_description = "This amazing animal combines the cunning character of a fox with the striped body and antennae of a bee. It has the fluffy fur of a fox and the light wings of a bee. It is smart and agile, but it is also friendly and always ready to help its friends"
+father = "Пчела"
+mother = "Лиса"
+enabled = false

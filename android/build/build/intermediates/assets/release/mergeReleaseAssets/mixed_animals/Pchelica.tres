@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pchelica.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пчелица"
+en_name = "Pchelica"
+description = "Этот удивительный зверёк сочетает в себе пушистое тело и полоски пчелы с яркими крылышками и глазками синицы. У него есть крошечные лапки пчелы и радужные перья на крылышках. Пчелица обитает в цветущих садах и лесах, где она летает от цветка к цветку, собирая нектар и напевая весёлые песенки. Она любит играть с бабочками и приносить капельки мёда своим друзьям"
+en_description = "This amazing little critter combines the fluffy body and stripes of a bee with the brightly colored wings and eyes of a tit. It has tiny bee legs and iridescent feathers on its wings. The Pchelica lives in flowering gardens and forests where it flies from flower to flower, collecting nectar and humming cheerful songs. She loves to play with butterflies and bring drops of honey to her friends"
+father = "Пчела"
+mother = "Синица"
+enabled = false

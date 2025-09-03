@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Solovant.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Соловант"
+en_name = "Solovant"
+description = "Этот удивительный гибрид сочетает в себе мудрость совы и величественность слона. Его огромные слониные уши украшены мягкими перьями, а его мудрые совиные глаза сверкают в темноте. Соловант обладает удивительной мудростью совы и невероятной силой слона"
+en_description = "This amazing hybrid combines the wisdom of an owl with the majesty of an elephant. His huge elephant ears are adorned with soft feathers, and his wise owl eyes sparkle in the dark. Solovant has the amazing wisdom of an owl and the incredible strength of an elephant"
+father = "Слон"
+mother = "Сова"
+enabled = false

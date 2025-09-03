@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pandarium.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пандариум"
+en_name = "Pandarium"
+description = "Этот удивительный зверь сочетает в себе милую черно-белую окраску панды с пушистой коричневой шерстью медведя. У него есть крупные черные ушки панды и круглые белые глаза медведя, которые всегда полны доброты. Пандариум обожает жить в густых бамбуковых зарослях, где он находит вкусные листья для своей пандовой полосатой пиццы"
+en_description = "This amazing animal combines the cute black and white coloring of a panda with the fluffy brown fur of a bear. He has large black panda ears and round white bear eyes that are always full of kindness. Pandarium loves living in dense bamboo thickets where he finds tasty leaves for his panda striped pizza"
+father = "Медведь"
+mother = "Панда"
+enabled = false

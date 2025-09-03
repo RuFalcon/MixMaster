@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Myshoala.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Мышоала"
+en_name = "Myshoala"
+description = "Представляем Мышоалу — милого и очаровательного гибрида коалы и мыши! Коалмыш сочетает в себе пушистость и спокойствие коалы с ловкостью и живостью мыши, создавая удивительное существо, которое никого не оставит равнодушным. Мышоала живет на ветвях эвкалиптовых деревьев, где он наслаждается вкусными листьями и ведет ночной образ жизни"
+en_description = "Introducing Myshoala, a cute and adorable hybrid of a koala and a mouse! Myshoala combines the fluffiness and calmness of a koala with the agility and liveliness of a mouse, creating an amazing creature that will leave no one indifferent. Myshoala lives in the branches of eucalyptus trees, where he enjoys the tasty leaves and leads a nocturnal lifestyle"
+father = "Коала"
+mother = "Мышь"
+enabled = false

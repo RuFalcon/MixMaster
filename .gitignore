@@ -1,0 +1,5 @@
+# Godot 3 specific ignores
+.import/
+export/
+*.translation
+*.backup

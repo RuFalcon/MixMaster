@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Sovenot.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Совенот"
+en_name = "Sovenoth"
+description = "Представьте себе Совенота — это загадочное существо с перьями, окрашенными в мягкие оттенки серого и коричневого, с яркими, вспышечными глазами, которые сверкают в темноте. Его мех пушист и мягок, а уши выглядят так, будто они всегда в состоянии затаиться"
+en_description = "Imagine Sovenoth, a mysterious creature with feathers colored in soft shades of gray and brown, with bright, flashy eyes that glow in the dark. Its fur is fluffy and soft, and its ears look as if they are always in a state of lurking"
+father = "Сова"
+mother = "Енот"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Olenekryl.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Оленекрыл"
+en_name = "Olenekryl"
+description = "Оленекрыл сочетает в себе яркое оперение синицы с грациозным телом и рогами оленя. У него есть крылышки синицы и стройные ноги оленя. Оленекрыл обитает в волшебных лесах и на солнечных лугах, где весело летает среди деревьев и легко скачет по траве"
+en_description = "The Olenekryl combines the colorful plumage of a tit with the graceful body and antlers of a deer. It has the wings of a tit and the slender legs of a deer. The Olenekryl lives in magical forests and sunny meadows, where it flies merrily among the trees and leaps easily through the grass"
+father = "Синица"
+mother = "Олень"
+enabled = false

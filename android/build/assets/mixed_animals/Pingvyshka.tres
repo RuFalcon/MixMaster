@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pingvyshka.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пингвишка"
+en_name = "Penguishka"
+description = "Пингвишка обладает пушистым черным мехом, усыпанным белыми пятнышками, как у настоящей мыши. Он плавает в водах Антарктики, ныряя глубоко под воду в поисках своих любимых угощений — рыбок и креветок. Затем он возвращается на сушу, чтобы прокатиться по свежевыпавшему снегу на своем легком и подвижном теле"
+en_description = "Penguishka has fluffy black fur with white spots, just like a real mouse. He swims in Antarctic waters, diving deep underwater to find his favorite treats - fish and shrimp. Then he returns to land to ride through the freshly fallen snow on his light and agile body"
+father = "Мышь"
+mother = "Пингвин"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Delfinula.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Дельфинула"
+en_name = "Delphinula"
+description = "Этот удивительный зверёк сочетает в себе грациозное тело дельфина с крыльями и усиками пчелы. Дельфинула обитает в глубоких морских водах и на цветущих лугах у берега, где она радостно плавает среди водорослей. Она способна преодолевать большие расстояния и обладает уникальным даром общения с другими животными"
+en_description = "This amazing animal combines the graceful body of a dolphin with the wings and antennae of a bee. The Delphinula lives in the deep waters of the sea and in the flowering meadows near the shore, where it swims happily among the algae. It is able to travel long distances and has the unique gift of communicating with other animals"
+father = "Пчела"
+mother = "Дельфин"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Krolen.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Кролен"
+en_name = "Crolen"
+description = "Его острые уши помогают ему ловко уловить звуки природы, а его изящные рога добавляют красоты и изящества этому загадочному созданию. Это существо излучает тепло и доброту, своим присутствием наполняя окружающий мир радостью и умиротворением. Кролены  вдохновляют нас на исследование природы и восхищают своей уникальной красотой"
+en_description = "Its sharp ears help it to catch the sounds of nature, and its graceful horns add beauty and grace to this mysterious creature. This creature radiates warmth and kindness, filling the world around him with joy and peace. Crolen inspire us to explore nature and delight us with their unique beauty"
+father = "Олень"
+mother = "Кролик"
+enabled = false

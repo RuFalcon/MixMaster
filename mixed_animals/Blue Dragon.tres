@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Blue Dragon.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Синий Дракон"
+en_name = "Blue Dragon"
+description = "Этот волшебный зверёк сочетает в себе мощные чешуйчатые челюсти крокодила с небольшим телом и крылышками синицы. У него есть острые зубы крокодила и небольшой, но пронзительный голосок синицы. Синий Дракон обитает у водоёмов и в лесу, где она охраняет свою территорию и поёт свои весёлые песенки"
+en_description = "This magical critter combines the powerful scaly jaws of a crocodile with the small body and wings of a tit. It has the sharp teeth of a crocodile and the small but piercing voice of a tit. The Blue Dragon lives near bodies of water and in the forest, where it guards its territory and sings its cheerful songs"
+father = "Крокодил"
+mother = "Синица"
+enabled = false

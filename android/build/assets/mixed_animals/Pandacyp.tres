@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pandacyp.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пандацып"
+en_name = "Pandatsyp"
+description = "Пандацып сочетает в себе милую нежность цыплёнка с мягкостью и обаянием панды. У Пандацыпа пушистая бело-чёрная шерстка и маленькие круглые ушки панды, которые невольно вызывают улыбку. Пандацып обитает в уютных бамбуковых лесах и на солнечных полянах. Он обожает кушать сочный бамбук и играть с маленькими Пандацыпами"
+en_description = "Pandatsyp combines the sweet tenderness of a chick with the softness and charm of a panda. Pandatsyp has fluffy white and black fur and small round panda ears that bring a smile to your face. Pandatsyp lives in cozy bamboo forests and sunny meadows. He loves to eat juicy bamboo and play with little Pandatsypas"
+father = "Цыплёнок"
+mother = "Панда"
+enabled = false

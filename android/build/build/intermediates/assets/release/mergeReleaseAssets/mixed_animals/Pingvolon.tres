@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pingvolon.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пингволон"
+en_name = "Pengvolon"
+description = "Пингволон – веселый гибрид, который объединил в себе грацию и утонченность пингвина с могучим телом и умом слона. Пингволон обладает необычайной ловкостью и способностью плавать под водой, но также обладает и мощью, которая делает его великолепным лидером среди других животных. Он обожает плавать в холодных водах океана и танцевать на берегу"
+en_description = "The Pengvolon is a fun hybrid that combines the grace and finesse of a penguin with the mighty body and intelligence of an elephant. The Pengvolon has extraordinary agility and the ability to swim underwater, but it also has a power that makes it a great leader among other animals. He loves to swim in the cold waters of the ocean and dance on the beach"
+father = "Слон"
+mother = "Пингвин"
+enabled = false

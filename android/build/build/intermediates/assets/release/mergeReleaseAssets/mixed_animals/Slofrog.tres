@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Slofrog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Слофрог"
+en_name = "Slofrog"
+description = "Слофрог - гармоничное сочетание слона и лягушки. Его тяжеловесные лапы оснащены гибкими пальцами, которые могут захватывать как стволы деревьев, так и плавно нырять в глубокие водоемы. Слофрог обладает удивительной гибкостью и стремительностью лягушки, позволяя ему виртуозно скакать по земле и плавно скользить в воде"
+en_description = "Slofrog is a harmonious combination of elephant and frog. Its heavy paws are equipped with flexible toes that can grasp both tree trunks and dive smoothly into deep bodies of water. Slofrog has the amazing flexibility and swiftness of a frog, allowing him to gallop masterfully on the ground and glide smoothly in the water"
+father = "Слон"
+mother = "Лягушка"
+enabled = false

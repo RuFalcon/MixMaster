@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Korovrog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Короврог"
+en_name = "Korovrog"
+description = "Короврог — загадочное создание с мягким, пушистым мехом коровы и гибким, ловким телом лягушки. Его широкие, влажные лапы помогают ему скользить по болотам и прудам с легкостью, словно танцуя на воде. Короврог обладает невероятной мощью и гибкостью. Он может подпрыгнуть на невероятные высоты, используя мощные задние ноги лягушки"
+en_description = "The Korovrog is a mysterious creature with the soft, fluffy fur of a cow and the flexible, agile body of a frog. Its broad, wet paws help it glide across swamps and ponds with ease, as if dancing on water. The Korovrog has incredible strength and flexibility. He can jump to incredible heights using the frog's powerful hind legs"
+father = "Корова"
+mother = "Лягушка"
+enabled = false

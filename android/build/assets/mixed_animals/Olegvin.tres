@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Remove-bg 164.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Олегвин"
+en_name = "Olegwin"
+description = "Олегвин ведут особый образ жизни, обитая как на суше, так и в воде. Они умелые пловцы и ловкие бегуны, способные наслаждаться всеми прелестями как суши, так и воды. Их присутствие на льду напоминает танец грации и ловкости, а в воде они становятся настоящими королями подводного мира"
+en_description = "The Olegwin lead a special way of life, inhabiting both land and water. They are skillful swimmers and agile runners, able to enjoy all the delights of both land and water. Their presence on the ice is like a dance of grace and agility, while in the water they become true kings of the underwater world"
+father = "Олень"
+mother = "Пингвин"
+enabled = false

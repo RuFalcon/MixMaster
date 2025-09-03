@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Cypogvin.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Цыпогвин"
+en_name = "Cypogvin"
+description = "У Цыпогвина пушистое перо и короткие крылышки пингвина, а его маленький клювик похож на носик пингвина. Цыпогвин обитает в ледяных водах Антарктиды и на солнечных берегах, где купается в ледяной воде и играет с другими Цыпогвинами. Он обожает скользить по льду и плавать среди скал, а его мягкое перо помогает сохранять тепло в холодных водах"
+en_description = "The Cypogvin has a fluffy feather and short penguin wings, and its little beak looks like a penguin's nose. The Cypogvin lives in the icy waters of Antarctica and on sunny shores, where it swims in icy water and plays with other Cypogvins. He loves to glide across the ice and swim among the rocks, and his soft feather helps keep him warm in the cold waters"
+father = "Цыплёнок"
+mother = "Пингвин"
+enabled = false

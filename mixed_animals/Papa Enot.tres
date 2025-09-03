@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Papa Enot.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Папа Енот"
+en_name = "Papa Raccoon"
+description = "У Папы Енота есть крупные лапы медведя и ловкие лапки енота. Папа Енот обожает проводить время в лесу, где он исследует каждый уголок и ищет вкусные ягоды и орехи. Он любит лазать по деревьям и прятаться в своей норке. Благодаря своей умной и хитрой натуре, Папа Енот всегда находит выход из любой ситуации и помогает своим друзьям"
+en_description = "Papa Raccoon has the big paws of a bear and the nimble feet of a raccoon. Papa Raccoon loves to spend time in the forest, where he explores every corner and looks for tasty berries and nuts. He loves to climb trees and hide in his burrow. Due to his clever and cunning nature, Papa Raccoon always finds a way out of any situation and helps his friends"
+father = "Медведь"
+mother = "Енот"
+enabled = false

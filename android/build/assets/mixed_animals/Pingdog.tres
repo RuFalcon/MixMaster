@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pingdog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пингдог"
+en_name = "Pingdog"
+description = "Пингдог — уникальное создание, совмещающее в себе веселый и игривый характер собаки и утонченную грацию и милую неуклюжесть пингвина. Пингдог обожает играть и веселиться, будучи всегда в центре внимания благодаря своему необычному внешнему виду. Он обладает непревзойденным чувством юмора и всегда приносит радость и смех своими озорными выходками."
+en_description = "The Pingdog is a unique creature that combines the fun and playful nature of a dog with the refined grace and cute clumsiness of a penguin.  Pingdog loves to play and have fun, being always in the center of attention thanks to his unusual appearance. He has an unrivaled sense of humor and always brings joy and laughter with his mischievous antics."
+father = "Собака"
+mother = "Пингвин"
+enabled = false

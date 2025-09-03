@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pchelozavr.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пчелозавр"
+en_name = "Beesaurus"
+description = "Этот волшебный зверь сочетает в себе острые чешуйчатые челюсти крокодила с мягкими пушистыми крыльями пчелы. . Пчелозавр обитает у водоёмов, где он охраняет воду и помогает сохранять экосистему. Он любит летать над водой и наблюдать за жизнью в лесу"
+en_description = "This magical beast combines the sharp scaly jaws of a crocodile with the soft fluffy wings of a bee.  Beesaurus lives near bodies of water where it protects the water and helps preserve the ecosystem. He likes to fly over the water and observe life in the forest"
+father = "Крокодил"
+mother = "Пчела"
+enabled = false

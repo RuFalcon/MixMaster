@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Girafola.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Жирафола"
+en_name = "Giraffola"
+description = "Жирафола — это мягкий, пушистый гибрид, слияние изящного жирафа и милого коалы. Великанское тело жирафа уравновешивает прыгучую и ловкую натуру коалы, позволяя Жирафоле легко лазить по деревьям и собирать сочные листья"
+en_description = "Giraffola is a soft, fluffy hybrid, a fusion of the graceful giraffe and the lovable koala.The giraffe's feline body balances the koala's bouncy and agile nature, allowing Giraffola to easily climb trees and pick succulent leaves"
+father = "Жираф"
+mother = "Коала"
+enabled = false

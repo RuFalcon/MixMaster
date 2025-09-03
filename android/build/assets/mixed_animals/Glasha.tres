@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Glasha.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Глаша"
+en_name = "Glasha"
+description = "Глаша сочетает в себе нежность и пушистость цыплёнка с весёлым кваканьем и умением прыгать лягушки. У Глаши пушистые перышки и пузырьки на боку, а её ножки украшены пушистыми плавниками. Глаша обитает в влажных болотах и уютных прудах. Она любит купаться в тёплой воде и прыгать среди лилий, испуская весёлые кваканья"
+en_description = "Glasha combines the tenderness and fluffiness of a chick with the fun quacking and hopping skills of a frog. Glasha has fluffy feathers and bubbles on her side, and her feet are decorated with fluffy fins. Glasha lives in wet swamps and cozy ponds. She likes to swim in warm water and jump among the lilies, making happy quacking noises"
+father = "Цыплёнок"
+mother = "Лягушка"
+enabled = false

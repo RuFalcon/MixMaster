@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Pandoshka.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Пандошка"
+en_name = "Pandoshka"
+description = "Этот волшебный гибрид сочетает в себе игривость и изысканность панды с ловкостью и независимостью кота. У Пандошки мягкая и пушистая шерсть панды, украшенная черно-белыми полосами и изящными ушками кота. Его грациозные движения и таинственный взгляд придают ему загадочный и привлекательный вид. Пандошка обожает проводить время на играх"
+en_description = "This magical hybrid combines the playfulness and sophistication of a panda with the agility and independence of a cat. Pandoshka has soft and fluffy panda fur adorned with black and white stripes and graceful cat ears. His graceful movements and mysterious gaze give him a mysterious and attractive look. Pandoshka loves to spend time playing"
+father = "Кот"
+mother = "Панда"
+enabled = false

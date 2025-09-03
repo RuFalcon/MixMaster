@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Enofant.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Енофант"
+en_name = "Coonfant"
+description = "Енофант – это крутой персонаж с мощным туловищем слона и ловкостью енота. Он обладает уникальной смесью силы и хитрости, которая позволяет ему справляться с любыми задачами. Енофант любит проводить время на свежем воздухе, и его любопытство и природная умная суть всегда вдохновляют его на новые приключения"
+en_description = "Coonfant is a badass character with the powerful torso of an elephant and the agility of a raccoon. He has a unique blend of strength and cunning that allows him to tackle any challenge. Coonfant loves spending time outdoors, and his curiosity and natural smarts always inspire him to take on new adventures"
+father = "Слон"
+mother = "Енот"
+enabled = false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Delfushka.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Дельфушка"
+en_name = "Delphusca"
+description = "Дельфушка – загадочное создание, которое сочетает в себе грацию дельфина и забавные черты лягушки. Его тело покрыто гладкой, блестящей кожей, словно морской волны, а ушные раковины напоминают плавники дельфина. Однако у него также есть мягкие и пушистые лягушачьи лапки, которые помогают ему прекрасно плавать как в воде, так и на суше"
+en_description = "The Delphusca is a mysterious creature that combines the grace of a dolphin with the amusing features of a frog. Its body is covered in smooth, shiny skin like a sea wave, and its ear flaps resemble dolphin fins. However, he also has soft and fluffy frog legs that help him swim beautifully both in the water and on land"
+father = "Дельфин"
+mother = "Лягушка"
+enabled = false

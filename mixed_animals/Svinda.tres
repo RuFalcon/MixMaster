@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Svinda.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Свинда"
+en_name = "Swinda"
+description = "Свинда — это веселый и любопытный гибрид, который сочетает в себе черты обеих своих родителей: мягкий пушистый мех панды и округлое тело свиньи. Его тело покрыто черно-белой шерстью, а на лице у него два ярких белых пятна вокруг глаз, напоминающих панду. Свинда обожает проводить время с друзьями, копаясь в земле в поисках вкусных корней и листьев"
+en_description = "Swinda is a fun and curious hybrid that combines features from both of his parents: the soft fluffy fur of a panda and the rounded body of a pig. His body is covered in black and white fur, and he has two bright white spots around his eyes on his face, reminiscent of a panda. Swinda loves spending time with his friends digging in the ground looking for tasty roots and leaves"
+father = "Панда"
+mother = "Свинья"
+enabled = false

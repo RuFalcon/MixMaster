@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Svinorog.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Свинорог"
+en_name = "Pighorn"
+description = "Свинорог — это волшебное создание с телом свиньи и узким, грациозным рогом единорога на лбу. Его пушистая свинячья мордашка украшена ярким рогом, излучающим магию. Свинорог обладает особой силой целительства и магическими способностями, но в то же время сохраняет веселый и игривый нрав свиньи"
+en_description = "The Pighorn is a magical creature with the body of a pig and a narrow, graceful unicorn horn on his forehead. Its fluffy pig face is adorned with a brightly colored horn that radiates magic. The Pighorn has special healing powers and magical abilities, but at the same time retains the fun and playful disposition of a pig"
+father = "Свинья"
+mother = "Единорог"
+enabled = false

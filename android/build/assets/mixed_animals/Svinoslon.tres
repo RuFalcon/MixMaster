@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Svinoslon.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Свинослон"
+en_name = "Swinoslon"
+description = "Его мощное тело покрыто густым буро-серым мехом с намеком на слоновью кожу, а маленькие ушки и курносый рылышко напоминают о свином происхождении. Несмотря на свои громоздкие размеры, Свинослон изобретателен и ловок, что делает его звездой среди своих друзей"
+en_description = "His powerful body is covered in thick brown-gray fur with a hint of elephant skin, and his small ears and snub nose are reminiscent of his pig origins. Despite his bulky size, Swinoslon is resourceful and agile, making him a star among his friends"
+father = "Слон"
+mother = "Свинья"
+enabled = false

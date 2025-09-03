@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=1]
+[ext_resource path="res://sprites/mixed_animals/Pchelomed.png" type="Texture" id=2]
+
+[resource]
+script = ExtResource( 1 )
+main_image = ExtResource( 2 )
+name = "Пчеломед"
+en_name = "Pchelomed"
+description = "Представь себе чудо-природы — гибрида медведя и пчелы! Это существо, которое выглядит как медведь, но имеет крылышки, как у пчелы, и может летать. У него пушистая коричневая шерсть и милые усики. Этот мишка любит собирать не только мёд, но и цветочный нектар."
+en_description = "Imagine a natural wonder - a bear-bee hybrid! It's a creature that looks like a bear but has wings like a bee and can fly. It has fluffy brown fur and cute antennae. This bear likes to collect not only honey, but also flower nectar."
+father = "Медведь"
+mother = "Пчела"
+enabled = false

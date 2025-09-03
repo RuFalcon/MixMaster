@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=2]
+
+[ext_resource path="res://sprites/mixed_animals/Ovcola.png" type="Texture" id=1]
+[ext_resource path="res://scripts/mixed_animals.gd" type="Script" id=2]
+
+[resource]
+script = ExtResource( 2 )
+main_image = ExtResource( 1 )
+name = "Овцола"
+en_name = "Ovcola"
+description = "Овцола имеет пушистую и густую шерсть, как у овцы, но с характерной серо-коричневой окраской коалы. У нее большие мягкие уши и умиротворенные глаза, которые всегда излучают доброту и спокойствие. Этот гибрид обожает проводить время на деревьях, как и коала, но вместо эвкалиптовых листьев предпочитает нежные травы и цветы"
+en_description = "The Ovcola has fluffy and thick fur like a sheep, but with the distinctive gray-brown coloring of a koala. She has large, soft ears and peaceful eyes that always exude kindness and calmness. This hybrid loves to spend time in trees like the koala, but instead of eucalyptus leaves, it prefers delicate grasses and flowers"
+father = "Коала"
+mother = "Овца"
+enabled = false
